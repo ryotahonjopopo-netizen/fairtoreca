@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-28T08:55:00+09:00",
+ "updatedAt": "2026-11-29T08:55:00+09:00",
  "sources": "入荷Now・カード抽選.com・トレカ抽選情報・各ショップ公式",
  "lotteries": [
   {
@@ -1319,7 +1319,8 @@
    "end": "2026-11-29T21:00:00+09:00",
    "note": "X告知・店頭応募",
    "source": "https://www.cardchusen.com/dragonball",
-   "addedAt": "2026-11-28T08:55:00+09:00"
+   "addedAt": "2026-11-28T08:55:00+09:00",
+   "url": "https://x.com/tbsminakuchi/status/2126103720333050149"
   },
   {
    "id": "db-tsutaya-minakuchi-de",
@@ -1330,7 +1331,110 @@
    "end": "2026-11-29T21:00:00+09:00",
    "note": "X告知・店頭応募",
    "source": "https://www.cardchusen.com/dragonball",
-   "addedAt": "2026-11-28T08:55:00+09:00"
+   "addedAt": "2026-11-28T08:55:00+09:00",
+   "url": "https://x.com/tbsminakuchi/status/2126103720333050149"
+  },
+  {
+   "id": "pk-ryuseinopao-hadou",
+   "game": "pokemon",
+   "product": "拡張パック ハドウシーカー（再販）",
+   "shop": "竜星のPAO各店（12店舗）",
+   "method": "online",
+   "start": "2026-11-28T12:00:00+09:00",
+   "end": "2026-11-30T23:59:00+09:00",
+   "url": "https://livepocket.jp/e/pdrhv",
+   "note": "LivePocketでWeb抽選・1人1店舗1回・上限到達で早期終了あり・店頭受取12/12〜12/14（本人確認）",
+   "result": "12/8〜",
+   "source": "https://nyuka-now.com/archives/2459",
+   "addedAt": "2026-11-29T08:55:00+09:00"
+  },
+  {
+   "id": "pk-kiddyland-fujimi-1128",
+   "game": "pokemon",
+   "product": "ミライドンex／コライドンex スターター&ビルドセット・30th CELEBRATION カードセット各種・ストームエメラルダ",
+   "shop": "キデイランド ららぽーと富士見店",
+   "method": "online",
+   "start": "2026-11-28T10:00:00+09:00",
+   "end": "2026-11-30T23:59:00+09:00",
+   "url": "https://livepocket.jp/e/89sfp",
+   "note": "LivePocketでWeb抽選（商品ごとに別ページ）・店頭受取12/5〜12/7",
+   "result": "12/4 18時以降",
+   "source": "https://nyuka-now.com/archives/2459",
+   "addedAt": "2026-11-29T08:55:00+09:00"
+  },
+  {
+   "id": "op-joshin-store-eb05",
+   "game": "onepiece",
+   "product": "エクストラブースター ONE PIECE Heroines Edition vol.2【EB-05】",
+   "shop": "ジョーシン（店頭）",
+   "method": "store",
+   "start": "2026-12-02T10:00:00+09:00",
+   "end": "2026-12-04T19:00:00+09:00",
+   "url": "https://shop.joshin.co.jp/app/",
+   "note": "店頭レジで応募（Joshinアプリ必須）・締切は12/4閉店まで・応募店舗で受取12/5〜12/7",
+   "result": "12/5",
+   "source": "https://nyuka-now.com/archives/97393",
+   "addedAt": "2026-11-29T08:55:00+09:00"
+  },
+  {
+   "id": "db-tsutaya-kitasenju-rtg",
+   "game": "dragonball",
+   "product": "フュージョンワールド REACH THE GOD",
+   "shop": "TSUTAYA Trading Card 北千住店",
+   "method": "online",
+   "end": "2026-11-29T20:00:00+09:00",
+   "url": "https://livepocket.jp/e/49mb4",
+   "note": "LivePocketでWeb抽選",
+   "source": "https://www.cardchusen.com/dragonball",
+   "addedAt": "2026-11-29T08:55:00+09:00"
+  },
+  {
+   "id": "db-bookoff-izunokuni-rtg",
+   "game": "dragonball",
+   "product": "フュージョンワールド REACH THE GOD",
+   "shop": "ブックオフ伊豆の国大仁店・メディアポリス伊豆の国大仁店",
+   "method": "store",
+   "end": "2026-12-04T18:00:00+09:00",
+   "url": "https://x.com/MP_IZu_Oohito/status/2126481449301791225",
+   "note": "X告知・店頭応募",
+   "source": "https://www.cardchusen.com/dragonball",
+   "addedAt": "2026-11-29T08:55:00+09:00"
+  },
+  {
+   "id": "db-dbstore-tokyo-rtg",
+   "game": "dragonball",
+   "product": "フュージョンワールド REACH THE GOD",
+   "shop": "DRAGON BALL STORE TOKYO",
+   "method": "online",
+   "end": "2026-12-04T23:59:00+09:00",
+   "url": "https://livepocket.jp/e/8bm7q",
+   "note": "LivePocketでWeb抽選",
+   "source": "https://www.cardchusen.com/dragonball",
+   "addedAt": "2026-11-29T08:55:00+09:00"
+  },
+  {
+   "id": "db-dbstore-tokyo-earth",
+   "game": "dragonball",
+   "product": "フュージョンワールド 地球育ちのサイヤ人",
+   "shop": "DRAGON BALL STORE TOKYO",
+   "method": "online",
+   "end": "2026-12-04T23:59:00+09:00",
+   "url": "https://livepocket.jp/e/ibozy",
+   "note": "LivePocketでWeb抽選",
+   "source": "https://www.cardchusen.com/dragonball",
+   "addedAt": "2026-11-29T08:55:00+09:00"
+  },
+  {
+   "id": "db-dbstore-tokyo-prince",
+   "game": "dragonball",
+   "product": "フュージョンワールド サイヤ人の王子",
+   "shop": "DRAGON BALL STORE TOKYO",
+   "method": "online",
+   "end": "2026-12-04T23:59:00+09:00",
+   "url": "https://livepocket.jp/e/1hooy",
+   "note": "LivePocketでWeb抽選",
+   "source": "https://www.cardchusen.com/dragonball",
+   "addedAt": "2026-11-29T08:55:00+09:00"
   }
  ]
 }
