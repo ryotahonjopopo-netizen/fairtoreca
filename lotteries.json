@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-29T08:55:00+09:00",
+ "updatedAt": "2026-11-30T08:54:00+09:00",
  "sources": "入荷Now・カード抽選.com・トレカ抽選情報・各ショップ公式",
  "lotteries": [
   {
@@ -177,34 +177,6 @@
    "addedAt": "2026-10-31T08:56:00+09:00"
   },
   {
-   "id": "pk-furuichi-hadou",
-   "addedAt": "2026-11-18T14:00:00+09:00",
-   "game": "pokemon",
-   "product": "拡張パック ハドウシーカー",
-   "shop": "古本市場",
-   "method": "online",
-   "note": "Web抽選",
-   "source": "https://nyuka-now.com/archives/2459",
-   "start": "2026-11-17T23:00:00+09:00",
-   "end": "2026-11-22T23:00:00+09:00",
-   "result": "11/25 23時頃",
-   "url": "https://www.furu1.net/news/news_information/pkop20261127sl"
-  },
-  {
-   "id": "pk-shimamura-1117",
-   "addedAt": "2026-11-18T14:00:00+09:00",
-   "game": "pokemon",
-   "product": "ハドウシーカー・30th CELEBRATION BOX／カードセット・ストームエメラルダ・スターターセットex・スペシャルデッキセットMEGA",
-   "shop": "しまむらパーク",
-   "method": "app",
-   "note": "しまむらアプリの会員証から応募",
-   "source": "https://nyuka-now.com/archives/2459",
-   "start": "2026-11-17T13:00:00+09:00",
-   "end": "2026-11-22T23:00:00+09:00",
-   "result": "11/23予定",
-   "url": "https://www.shop-shimamura.com/disp/itemlist/?pre_rsv_icon=1"
-  },
-  {
    "id": "pk-corocoro-100",
    "addedAt": "2026-11-18T14:00:00+09:00",
    "game": "pokemon",
@@ -219,87 +191,6 @@
    "url": "https://lifetunes-mall.jp/shop/form/form.aspx?questionnaire=c3060_pokemoncard100_lot"
   },
   {
-   "id": "pk-torekaste-hadou",
-   "addedAt": "2026-11-18T14:00:00+09:00",
-   "game": "pokemon",
-   "product": "拡張パック ハドウシーカー",
-   "shop": "トレカステーション各店",
-   "method": "store",
-   "note": "店頭QRからLivePocketで応募。各店のXを確認",
-   "source": "https://nyuka-now.com/archives/2459",
-   "start": "2026-11-16T18:00:00+09:00",
-   "end": "2026-11-22T23:59:00+09:00",
-   "result": "11/24予定"
-  },
-  {
-   "id": "pk-hobbyoff-hadou",
-   "addedAt": "2026-11-18T14:00:00+09:00",
-   "game": "pokemon",
-   "product": "拡張パック ハドウシーカー",
-   "shop": "ホビーオフ（一部店舗）",
-   "method": "store",
-   "note": "店頭で応募",
-   "source": "https://nyuka-now.com/archives/2459",
-   "start": "2026-11-16T10:00:00+09:00",
-   "end": "2026-11-22T19:30:00+09:00",
-   "result": "11/25 15時以降",
-   "url": "https://x.com/Hbkokubotoreca/status/2122151320077676920"
-  },
-  {
-   "id": "pk-champion-hadou",
-   "addedAt": "2026-11-18T14:00:00+09:00",
-   "game": "pokemon",
-   "product": "拡張パック ハドウシーカー",
-   "shop": "トレカチャンピオン各店",
-   "method": "sns",
-   "note": "各店のXにDMで応募",
-   "source": "https://nyuka-now.com/archives/2459",
-   "start": "2026-11-16T00:00:00+09:00",
-   "end": "2026-11-22T23:59:00+09:00",
-   "result": "11/25（当選者のみDM）"
-  },
-  {
-   "id": "pk-oretan-hadou",
-   "addedAt": "2026-11-18T14:00:00+09:00",
-   "game": "pokemon",
-   "product": "拡張パック ハドウシーカー",
-   "shop": "オレタン各店",
-   "method": "online",
-   "note": "オレモバ会員のWeb抽選",
-   "source": "https://nyuka-now.com/archives/2459",
-   "start": "2026-11-10T20:00:00+09:00",
-   "end": "2026-11-22T23:59:00+09:00",
-   "result": "11/24予定",
-   "url": "https://oretan.membercard.jp/lottery"
-  },
-  {
-   "id": "pk-surugaya-hadou",
-   "addedAt": "2026-11-18T14:00:00+09:00",
-   "game": "pokemon",
-   "product": "拡張パック ハドウシーカー",
-   "shop": "駿河屋",
-   "method": "sns",
-   "note": "Xでフォロー・リポスト＋Web",
-   "source": "https://nyuka-now.com/archives/2459",
-   "start": "2026-11-05T12:00:00+09:00",
-   "end": "2026-11-22T23:59:00+09:00",
-   "result": "11/23",
-   "url": "https://www.suruga-ya.jp/blog/?q=pokeka_chusen261105.html"
-  },
-  {
-   "id": "pk-iy-30th",
-   "addedAt": "2026-11-18T14:00:00+09:00",
-   "game": "pokemon",
-   "product": "30th CELEBRATION BOX",
-   "shop": "イトーヨーカドー・アリオ（一部店舗）",
-   "method": "store",
-   "note": "店頭QRからLivePocketで応募",
-   "source": "https://nyuka-now.com/archives/2459",
-   "start": "2026-11-20T00:00:00+09:00",
-   "end": "2026-11-22T23:59:00+09:00",
-   "result": "LivePocketで発表"
-  },
-  {
    "id": "op-dmm-1117",
    "addedAt": "2026-11-18T14:00:00+09:00",
    "game": "onepiece",
@@ -312,58 +203,6 @@
    "end": "2026-11-24T15:00:00+09:00",
    "result": "11/26から4日以内にメール",
    "url": "https://www.dmm.com/mono/hobby/-/list/=/article=keyword/id=308378/"
-  },
-  {
-   "id": "op-shimamura-1117",
-   "addedAt": "2026-11-18T14:00:00+09:00",
-   "game": "onepiece",
-   "product": "OP-17・ブースターパック 神の支配【OP-18】",
-   "shop": "しまむらパーク",
-   "method": "app",
-   "note": "しまむらアプリで応募",
-   "source": "https://nyuka-now.com/archives/97393",
-   "start": "2026-11-17T13:00:00+09:00",
-   "end": "2026-11-22T23:00:00+09:00",
-   "result": "11/23予定（メール）",
-   "url": "https://www.shop-shimamura.com/item/0162100011161/?cl=211"
-  },
-  {
-   "id": "op-pb-op17",
-   "addedAt": "2026-11-18T14:00:00+09:00",
-   "game": "onepiece",
-   "product": "OP-17",
-   "shop": "プレミアムバンダイ",
-   "method": "online",
-   "note": "Web抽選",
-   "source": "https://nyuka-now.com/archives/97393",
-   "start": "2026-11-16T12:00:00+09:00",
-   "end": "2026-11-22T23:00:00+09:00",
-   "result": "11月下旬",
-   "url": "https://p-bandai.jp/item/item-1000261368/"
-  },
-  {
-   "id": "db-champion-osu-1122",
-   "addedAt": "2026-11-18T14:00:00+09:00",
-   "game": "dragonball",
-   "product": "フュージョンワールド DUAL EVOLUTION・CROSS FORCE・STORY BOOSTER 01",
-   "shop": "トレカチャンピオン大須店",
-   "method": "store",
-   "note": "店頭（会員・本人確認）",
-   "source": "https://www.cardchusen.com/dragonball",
-   "end": "2026-11-22T21:00:00+09:00",
-   "url": "https://x.com/Champion_osu/status/2121928555575787573"
-  },
-  {
-   "id": "db-aeonkyushu-rtg",
-   "addedAt": "2026-11-18T14:00:00+09:00",
-   "game": "dragonball",
-   "product": "フュージョンワールド REACH THE GOD",
-   "shop": "イオン九州（iAEONアプリ）",
-   "method": "app",
-   "note": "iAEONアプリで応募",
-   "source": "https://www.cardchusen.com/dragonball",
-   "end": "2026-11-22T23:59:00+09:00",
-   "url": "https://www.aeon-kyushu.info/customer/information/archives/147"
   },
   {
    "id": "db-dmm-dual",
@@ -388,19 +227,6 @@
    "source": "https://www.cardchusen.com/dragonball",
    "end": "2026-12-06T21:00:00+09:00",
    "url": "https://x.com/Midori_SiraKawa/status/2119322523443818945"
-  },
-  {
-   "id": "pk-torepla55-hadou",
-   "game": "pokemon",
-   "product": "拡張パック ハドウシーカー",
-   "shop": "トレカプラザ55通販",
-   "method": "online",
-   "start": "2026-11-18T20:00:00+09:00",
-   "end": "2026-11-22T23:59:00+09:00",
-   "url": "https://docs.google.com/forms/d/e/1FAIpQLSeNdQItGyUMs7dhwBfG_MXHz3ytkmwhOmev9BPbJHIjDAjnBQ/viewform",
-   "note": "Web抽選（Googleフォーム）",
-   "source": "https://nyuka-now.com/archives/2459",
-   "addedAt": "2026-11-19T08:53:00+09:00"
   },
   {
    "id": "pk-hareruya2-hadou",
@@ -481,20 +307,6 @@
    "addedAt": "2026-11-20T08:55:00+09:00"
   },
   {
-   "id": "pk-otakara-hadou",
-   "game": "pokemon",
-   "product": "拡張パック ハドウシーカー",
-   "shop": "お宝創庫グループ（一部店舗）",
-   "method": "app",
-   "start": "2026-11-19T12:00:00+09:00",
-   "end": "2026-11-22T23:45:00+09:00",
-   "url": "https://www.otakarasouko.com/information/109459977/",
-   "note": "アプリ会員限定（お宝創庫・おじゃま館・メディオ！・プレイズ）",
-   "result": "11/25頃",
-   "source": "https://nyuka-now.com/archives/2459",
-   "addedAt": "2026-11-20T08:55:00+09:00"
-  },
-  {
    "id": "pk-gangi-vstar",
    "game": "pokemon",
    "product": "ハイクラスパック VSTARユニバース",
@@ -509,20 +321,6 @@
    "addedAt": "2026-11-20T08:55:00+09:00"
   },
   {
-   "id": "op-mugiwara-op17",
-   "game": "onepiece",
-   "product": "ブースターパック 世界最強の戦士【OP-17】（再入荷）",
-   "shop": "ONE PIECE 麦わらストア 各店",
-   "method": "online",
-   "start": "2026-11-20T00:00:00+09:00",
-   "end": "2026-11-22T23:59:00+09:00",
-   "url": "https://www.mugiwara-store.com/news/3131/",
-   "note": "LivePocket（店舗ごとに申込ページ）",
-   "result": "11/23〜11/26予定",
-   "source": "https://nyuka-now.com/archives/97393",
-   "addedAt": "2026-11-20T08:55:00+09:00"
-  },
-  {
    "id": "pk-toycomp-hadou",
    "game": "pokemon",
    "product": "拡張パック ハドウシーカー",
@@ -533,20 +331,6 @@
    "url": "https://toycomp.membercard.jp/",
    "note": "Web抽選（トイコンプモバイル会員）",
    "result": "11/24予定",
-   "source": "https://nyuka-now.com/archives/2459",
-   "addedAt": "2026-11-21T08:57:00+09:00"
-  },
-  {
-   "id": "pk-hmv-hadou",
-   "game": "pokemon",
-   "product": "拡張パック ハドウシーカー",
-   "shop": "HMVトレカショップ各店",
-   "method": "store",
-   "start": "2026-11-20T13:00:00+09:00",
-   "end": "2026-11-22T20:59:00+09:00",
-   "url": "https://nyuka-now.com/archives/2459",
-   "note": "店頭掲示の二次元コードから応募",
-   "result": "11/25予定",
    "source": "https://nyuka-now.com/archives/2459",
    "addedAt": "2026-11-21T08:57:00+09:00"
   },
@@ -565,34 +349,6 @@
    "addedAt": "2026-11-21T08:57:00+09:00"
   },
   {
-   "id": "pk-girafull-hadou",
-   "game": "pokemon",
-   "product": "拡張パック ハドウシーカー",
-   "shop": "ジラフル各店",
-   "method": "online",
-   "start": "2026-11-20T12:00:00+09:00",
-   "end": "2026-11-22T23:59:00+09:00",
-   "url": "https://livepocket.jp/p/puf0p",
-   "note": "LivePocket（店舗ごとに応募ページ）",
-   "result": "11/24までに発表",
-   "source": "https://nyuka-now.com/archives/2459",
-   "addedAt": "2026-11-21T08:57:00+09:00"
-  },
-  {
-   "id": "pk-fullcomp-hadou-1120",
-   "game": "pokemon",
-   "product": "拡張パック ハドウシーカー",
-   "shop": "フルコンプ（一部店舗）",
-   "method": "online",
-   "start": "2026-11-20T10:50:00+09:00",
-   "end": "2026-11-22T23:59:00+09:00",
-   "url": "https://livepocket.jp/e/xovyf",
-   "note": "LivePocket・プレイヤーズクラブIDが必要・1店舗1回",
-   "result": "11/24〜11/25予定",
-   "source": "https://nyuka-now.com/archives/2459",
-   "addedAt": "2026-11-21T08:57:00+09:00"
-  },
-  {
    "id": "pk-gamearc-hadou",
    "game": "pokemon",
    "product": "拡張パック ハドウシーカー",
@@ -603,20 +359,6 @@
    "url": "https://nyuka-now.com/archives/2459",
    "note": "モバイル会員ページの「抽選申込み」から",
    "result": "11/25",
-   "source": "https://nyuka-now.com/archives/2459",
-   "addedAt": "2026-11-21T08:57:00+09:00"
-  },
-  {
-   "id": "pk-pokelounge-storm",
-   "game": "pokemon",
-   "product": "ストームエメラルダ",
-   "shop": "ポケモンカードラウンジ渋谷店",
-   "method": "online",
-   "start": "2026-11-20T10:00:00+09:00",
-   "end": "2026-11-22T23:59:00+09:00",
-   "url": "https://cloud-pass.jp/pr/d5111f868ba8f555add7ef4d8c943ffd19273ae3a622a02861f04cf1c0db1e55",
-   "note": "Web抽選",
-   "result": "12/1 18時以降順次",
    "source": "https://nyuka-now.com/archives/2459",
    "addedAt": "2026-11-21T08:57:00+09:00"
   },
@@ -1435,6 +1177,46 @@
    "note": "LivePocketでWeb抽選",
    "source": "https://www.cardchusen.com/dragonball",
    "addedAt": "2026-11-29T08:55:00+09:00"
+  },
+  {
+   "id": "pk-dorasuta-hadou",
+   "game": "pokemon",
+   "product": "拡張パック ハドウシーカー",
+   "shop": "ドラゴンスター通販",
+   "method": "online",
+   "start": "2026-11-29T22:00:00+09:00",
+   "end": "2026-12-02T23:59:00+09:00",
+   "url": "https://dorasuta.membercard.jp/lottery",
+   "note": "会員Web抽選・購入12/5〜12/7",
+   "result": "12/4予定",
+   "source": "https://nyuka-now.com/archives/2459",
+   "addedAt": "2026-11-30T08:54:00+09:00"
+  },
+  {
+   "id": "pk-tcg193-30th",
+   "game": "pokemon",
+   "product": "30th CELEBRATION カードセット（9種セット）",
+   "shop": "TCGショップ193各店",
+   "method": "online",
+   "start": "2026-11-29T17:00:00+09:00",
+   "end": "2026-12-03T23:59:00+09:00",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSdgHDHH6OS9j3QHDgYkPsdIGHIN9FCza9WF2AojVD_t8m_woA/viewform",
+   "note": "10/30までに入会した193会員（通販会員は対象外）・店頭QRから応募・店頭受取12/5〜12/7（本人確認）",
+   "source": "https://nyuka-now.com/archives/2459",
+   "addedAt": "2026-11-30T08:54:00+09:00"
+  },
+  {
+   "id": "pk-yellowsub-hadou",
+   "game": "pokemon",
+   "product": "ハドウシーカー・ムニキスゼロ",
+   "shop": "イエローサブマリン各店",
+   "method": "store",
+   "start": "2026-11-29T10:00:00+09:00",
+   "end": "2026-12-02T20:00:00+09:00",
+   "url": "https://x.com/YS_INFO/",
+   "note": "店頭QR→LivePocket・11/29〜12/2発行の300円以上のレシートが必要・ハドウシーカー過去当選者は対象外・当選時マイナンバーカード・購入12/6〜12/8",
+   "source": "https://nyuka-now.com/archives/2459",
+   "addedAt": "2026-11-30T08:54:00+09:00"
   }
  ]
 }
