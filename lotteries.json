@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T08:57:00+09:00",
+ "updatedAt": "2026-12-06T08:57:00+09:00",
  "sources": "入荷Now・カード抽選.com・トレカ抽選情報・各ショップ公式",
  "lotteries": [
   {
@@ -327,18 +327,6 @@
    "addedAt": "2026-11-25T08:55:00+09:00"
   },
   {
-   "id": "db-jumpshop-rtg",
-   "game": "dragonball",
-   "product": "フュージョンワールド REACH THE GOD",
-   "shop": "JUMP SHOP各店",
-   "method": "online",
-   "end": "2026-11-28T23:59:00+09:00",
-   "url": "https://livepocket.jp/p/k-xl2",
-   "note": "LivePocketでWeb抽選・会員・本人確認",
-   "source": "https://www.cardchusen.com/dragonball",
-   "addedAt": "2026-11-25T08:55:00+09:00"
-  },
-  {
    "id": "pk-oretan-hadou-1125",
    "game": "pokemon",
    "product": "拡張パック ハドウシーカー（再販）",
@@ -375,18 +363,6 @@
    "note": "会員・購入履歴条件あり・SMS認証",
    "source": "https://nyuka-now.com/archives/2459",
    "url": "https://edion-cp.com/edionnet01031",
-   "addedAt": "2026-11-26T08:55:00+09:00"
-  },
-  {
-   "id": "db-tsutaya-akebono-rtg",
-   "game": "dragonball",
-   "product": "フュージョンワールド REACH THE GOD",
-   "shop": "ヤマト屋書店TSUTAYAあけぼの店",
-   "method": "store",
-   "end": "2026-11-28T23:59:00+09:00",
-   "url": "https://livepocket.jp/e/ozq6v",
-   "note": "LivePocketで応募・店頭受取・会員・本人確認",
-   "source": "https://www.cardchusen.com/dragonball",
    "addedAt": "2026-11-26T08:55:00+09:00"
   },
   {
@@ -1417,10 +1393,10 @@
    "game": "dragonball",
    "product": "フュージョンワールド REACH THE GOD",
    "shop": "TSUTAYAインターパーク店",
-   "method": "online",
+   "method": "store",
    "end": "2026-12-07T19:30:00+09:00",
-   "url": "https://x.com/TSUTAYA_ip/status/2128672134134476973",
-   "note": "応募方法は店舗のXで確認",
+   "url": "https://livepocket.jp/e/19wej",
+   "note": "LivePocketで抽選（TSUTAYA Trading Card 宇都宮インターパークビレッジ）・1人1BOX・店頭受取12/12〜12/13・結果12/8",
    "source": "https://www.cardchusen.com/dragonball",
    "addedAt": "2026-12-05T08:57:00+09:00"
   },
@@ -1459,6 +1435,128 @@
    "note": "Xで応募（SNS抽選）",
    "source": "https://www.cardchusen.com/dragonball",
    "addedAt": "2026-12-05T08:57:00+09:00"
+  },
+  {
+   "id": "pk-ryuseinopao-ninja",
+   "game": "pokemon",
+   "product": "ニンジャスピナー（再販）",
+   "shop": "竜星のPAO各店（12店舗）",
+   "method": "online",
+   "start": "2026-12-05T12:00:00+09:00",
+   "end": "2026-12-07T23:59:00+09:00",
+   "note": "LivePocketでWeb抽選・当選者は店頭で購入",
+   "source": "https://nyuka-now.com/archives/2459",
+   "url": "https://livepocket.jp/e/z9ek8a",
+   "addedAt": "2026-12-06T08:57:00+09:00"
+  },
+  {
+   "id": "pk-joshin-store-30th",
+   "game": "pokemon",
+   "product": "30th CELEBRATION BOX",
+   "shop": "ジョーシン（店頭）",
+   "method": "store",
+   "start": "2026-12-08T10:00:00+09:00",
+   "end": "2026-12-10T20:00:00+09:00",
+   "note": "店頭レジで応募（Joshinアプリ必須）・応募店舗で受取",
+   "source": "https://nyuka-now.com/archives/2459",
+   "url": "https://shop.joshin.co.jp/app/",
+   "addedAt": "2026-12-06T08:57:00+09:00"
+  },
+  {
+   "id": "db-kiddyland-fujimi-rtg",
+   "game": "dragonball",
+   "product": "フュージョンワールド REACH THE GOD",
+   "shop": "キデイランド ららぽーと富士見店",
+   "method": "store",
+   "end": "2026-12-07T23:59:00+09:00",
+   "url": "https://livepocket.jp/e/pxxw7",
+   "note": "LivePocketで購入券抽選・1枚につき1BOX・購入12/12〜12/14",
+   "source": "https://www.cardchusen.com/dragonball",
+   "addedAt": "2026-12-06T08:57:00+09:00"
+  },
+  {
+   "id": "db-tsutaya-himejihiromine-rtg",
+   "game": "dragonball",
+   "product": "フュージョンワールド REACH THE GOD",
+   "shop": "TSUTAYA姫路広峰店",
+   "method": "store",
+   "end": "2026-12-07T22:59:00+09:00",
+   "url": "https://livepocket.jp/e/k50vw",
+   "note": "LivePocketで抽選・1人1BOX・15歳以上・店頭受取12/12〜12/13",
+   "source": "https://www.cardchusen.com/dragonball",
+   "addedAt": "2026-12-06T08:57:00+09:00"
+  },
+  {
+   "id": "db-tsutaya-shinmei-rtg",
+   "game": "dragonball",
+   "product": "フュージョンワールド REACH THE GOD",
+   "shop": "TSUTAYA神明店",
+   "method": "store",
+   "end": "2026-12-07T23:59:00+09:00",
+   "url": "https://livepocket.jp/e/4384c",
+   "note": "LivePocketで購入券抽選・受取時にマイナンバーカードとQR・購入12/12〜12/14",
+   "source": "https://www.cardchusen.com/dragonball",
+   "addedAt": "2026-12-06T08:57:00+09:00"
+  },
+  {
+   "id": "db-zest-sagamihara-rtg",
+   "game": "dragonball",
+   "product": "フュージョンワールド REACH THE GOD",
+   "shop": "ゼスト相模原店 トレカ館",
+   "method": "online",
+   "end": "2026-12-09T23:59:00+09:00",
+   "url": "https://x.com/zest_sgm_toreca/status/2128817846033523035",
+   "note": "X抽選・応募方法は店舗のXで確認",
+   "source": "https://www.cardchusen.com/dragonball",
+   "addedAt": "2026-12-06T08:57:00+09:00"
+  },
+  {
+   "id": "db-bookoff-lalaportbay-rtg",
+   "game": "dragonball",
+   "product": "フュージョンワールド REACH THE GOD",
+   "shop": "ブックオフスーパーバザー ららぽーとTOKYO-BAY North Gate店",
+   "method": "online",
+   "end": "2026-12-09T23:59:00+09:00",
+   "url": "https://x.com/bookoff_LaLa/status/2129089672504828214",
+   "note": "会員・本人確認あり・応募方法は店舗のXで確認",
+   "source": "https://www.cardchusen.com/dragonball",
+   "addedAt": "2026-12-06T08:57:00+09:00"
+  },
+  {
+   "id": "db-tcpit-nagano-rtg",
+   "game": "dragonball",
+   "product": "フュージョンワールド REACH THE GOD",
+   "shop": "トレーディングカードピット長野駅前店",
+   "method": "online",
+   "end": "2026-12-10T22:00:00+09:00",
+   "url": "https://shoplottery.e-starbox.com/lottery/entry?code=0TVCO4r3qS",
+   "note": "アプリ会員・e-starboxで応募",
+   "source": "https://www.cardchusen.com/dragonball",
+   "addedAt": "2026-12-06T08:57:00+09:00"
+  },
+  {
+   "id": "db-bookoff-higashichiba-saiyan",
+   "game": "dragonball",
+   "product": "フュージョンワールド 地球育ちのサイヤ人・サイヤ人の王子・REACH THE GOD",
+   "shop": "ブックオフ東千葉祐光店",
+   "method": "online",
+   "end": "2026-12-10T15:00:00+09:00",
+   "url": "https://x.com/bookoff_yuukou/status/2128784742850134216",
+   "note": "アプリ会員・商品ごとに応募（店舗のXで確認）",
+   "source": "https://www.cardchusen.com/dragonball",
+   "addedAt": "2026-12-06T08:57:00+09:00"
+  },
+  {
+   "id": "db-bookoff-konanmaruyamadai-rtg",
+   "game": "dragonball",
+   "product": "フュージョンワールド REACH THE GOD",
+   "shop": "ブックオフ横浜港南丸山台店",
+   "method": "online",
+   "end": "2026-12-10T22:00:00+09:00",
+   "url": "https://x.com/bokounan/status/2128804727240765646",
+   "note": "X抽選・会員・本人確認あり",
+   "source": "https://www.cardchusen.com/dragonball",
+   "addedAt": "2026-12-06T08:57:00+09:00"
   }
  ]
 }
