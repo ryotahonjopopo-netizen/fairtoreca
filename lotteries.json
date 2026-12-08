@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T08:55:00+09:00",
+ "updatedAt": "2026-12-09T08:55:00+09:00",
  "sources": "入荷Now・カード抽選.com・トレカ抽選情報・各ショップ公式",
  "lotteries": [
   {
@@ -1489,6 +1489,95 @@
    "note": "会員限定",
    "source": "https://www.cardchusen.com/dragonball",
    "addedAt": "2026-12-08T08:55:00+09:00"
+  },
+  {
+   "id": "pk-shimamura-1208",
+   "game": "pokemon",
+   "product": "30th CELEBRATION BOX・ハドウシーカー・ストームエメラルダ・ニンジャスピナー・ムニキスゼロ",
+   "shop": "しまむらパーク（しまむらアプリ）",
+   "method": "app",
+   "start": "2026-12-08T13:00:00+09:00",
+   "end": "2026-12-13T23:00:00+09:00",
+   "note": "しまむらアプリ会員・応募にチケットが必要",
+   "source": "https://nyuka-now.com/archives/2459",
+   "url": "https://www.shop-shimamura.com/disp/itemlist/?q=%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89&b=shimamura",
+   "addedAt": "2026-12-09T08:55:00+09:00"
+  },
+  {
+   "id": "pk-rakutenbooks-1211",
+   "game": "pokemon",
+   "product": "30th CELEBRATION BOX・カードセット9種・ハドウシーカー・ストームエメラルダ・ニンジャスピナー・ムニキスゼロ・スペシャルデッキセットMEGA",
+   "shop": "楽天ブックス",
+   "method": "online",
+   "start": "2026-12-11T10:00:00+09:00",
+   "end": "2026-12-14T09:59:00+09:00",
+   "note": "楽天会員・1人1回",
+   "source": "https://nyuka-now.com/archives/2459",
+   "url": "https://books.rakuten.co.jp/rb/18595457/",
+   "addedAt": "2026-12-09T08:55:00+09:00"
+  },
+  {
+   "id": "op-famima-op19",
+   "game": "onepiece",
+   "product": "ブースターパック 応答せよ、世界【OP-19】",
+   "shop": "ファミマオンライン",
+   "method": "online",
+   "start": "2026-12-08T10:00:00+09:00",
+   "end": "2026-12-14T23:59:00+09:00",
+   "note": "ファミリーマートのメルマガ会員限定・店舗受取",
+   "source": "https://nyuka-now.com/archives/97393",
+   "url": "https://famima-online.family.co.jp/item?itemCode=100164041979699660",
+   "addedAt": "2026-12-09T08:55:00+09:00"
+  },
+  {
+   "id": "op-pbandai-op16",
+   "game": "onepiece",
+   "product": "ブースターパック 決戦の刻【OP-16】",
+   "shop": "プレミアムバンダイ",
+   "method": "online",
+   "start": "2026-12-08T12:00:00+09:00",
+   "end": "2026-12-14T23:00:00+09:00",
+   "note": "1人1点・オンライン購入",
+   "source": "https://nyuka-now.com/archives/97393",
+   "url": "https://p-bandai.jp/item/item-1000262353/",
+   "addedAt": "2026-12-09T08:55:00+09:00"
+  },
+  {
+   "id": "op-thebigextra-st37",
+   "game": "onepiece",
+   "product": "スタートデッキ ST-37・ST-38",
+   "shop": "ザ・ビッグエクストラ（一部店舗）",
+   "method": "app",
+   "start": "2026-12-08T00:00:00+09:00",
+   "end": "2026-12-10T23:59:00+09:00",
+   "note": "iAEONアプリで応募・店舗受取",
+   "source": "https://nyuka-now.com/archives/97393",
+   "addedAt": "2026-12-09T08:55:00+09:00"
+  },
+  {
+   "id": "op-yamada-1207",
+   "game": "onepiece",
+   "product": "決戦の刻【OP-16】・世界最強の戦士【OP-17】・EB-05",
+   "shop": "ヤマダデンキ（ヤマダデジタル会員アプリ）",
+   "method": "app",
+   "start": "2026-12-07T23:00:00+09:00",
+   "end": "2026-12-09T23:59:00+09:00",
+   "note": "ヤマダデジタル会員アプリから応募",
+   "source": "https://nyuka-now.com/archives/97393",
+   "url": "https://www.yamada-denki.jp/service/pointservice/digital-kaiin.html",
+   "addedAt": "2026-12-09T08:55:00+09:00"
+  },
+  {
+   "id": "db-amiami-sb02",
+   "game": "dragonball",
+   "product": "フュージョンワールド STORY BOOSTER 02・STORY BOOSTER 01（再販）",
+   "shop": "あみあみ",
+   "method": "online",
+   "end": "2026-12-10T13:59:00+09:00",
+   "url": "https://form.amiami.jp/draw20261208",
+   "note": "メルマガ購読が条件・当選通知12/11",
+   "source": "https://www.cardchusen.com/dragonball",
+   "addedAt": "2026-12-09T08:55:00+09:00"
   }
  ]
 }
