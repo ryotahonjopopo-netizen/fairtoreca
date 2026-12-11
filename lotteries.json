@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T08:54:00+09:00",
+ "updatedAt": "2026-12-12T08:54:00+09:00",
  "sources": "入荷Now・カード抽選.com・トレカ抽選情報・各ショップ公式",
  "lotteries": [
   {
@@ -264,68 +264,6 @@
    "addedAt": "2026-11-28T08:55:00+09:00"
   },
   {
-   "id": "op-joshin-store-eb05",
-   "game": "onepiece",
-   "product": "エクストラブースター ONE PIECE Heroines Edition vol.2【EB-05】",
-   "shop": "ジョーシン（店頭）",
-   "method": "store",
-   "start": "2026-12-02T10:00:00+09:00",
-   "end": "2026-12-04T19:00:00+09:00",
-   "url": "https://shop.joshin.co.jp/app/",
-   "note": "店頭レジで応募（Joshinアプリ必須）・締切は12/4閉店まで・応募店舗で受取12/5〜12/7",
-   "result": "12/5",
-   "source": "https://nyuka-now.com/archives/97393",
-   "addedAt": "2026-11-29T08:55:00+09:00"
-  },
-  {
-   "id": "db-bookoff-izunokuni-rtg",
-   "game": "dragonball",
-   "product": "フュージョンワールド REACH THE GOD",
-   "shop": "ブックオフ伊豆の国大仁店・メディアポリス伊豆の国大仁店",
-   "method": "store",
-   "end": "2026-12-04T18:00:00+09:00",
-   "url": "https://x.com/MP_IZu_Oohito/status/2126481449301791225",
-   "note": "X告知・店頭応募",
-   "source": "https://www.cardchusen.com/dragonball",
-   "addedAt": "2026-11-29T08:55:00+09:00"
-  },
-  {
-   "id": "db-dbstore-tokyo-rtg",
-   "game": "dragonball",
-   "product": "フュージョンワールド REACH THE GOD",
-   "shop": "DRAGON BALL STORE TOKYO",
-   "method": "online",
-   "end": "2026-12-04T23:59:00+09:00",
-   "url": "https://livepocket.jp/e/8bm7q",
-   "note": "LivePocketでWeb抽選",
-   "source": "https://www.cardchusen.com/dragonball",
-   "addedAt": "2026-11-29T08:55:00+09:00"
-  },
-  {
-   "id": "db-dbstore-tokyo-earth",
-   "game": "dragonball",
-   "product": "フュージョンワールド 地球育ちのサイヤ人",
-   "shop": "DRAGON BALL STORE TOKYO",
-   "method": "online",
-   "end": "2026-12-04T23:59:00+09:00",
-   "url": "https://livepocket.jp/e/ibozy",
-   "note": "LivePocketでWeb抽選",
-   "source": "https://www.cardchusen.com/dragonball",
-   "addedAt": "2026-11-29T08:55:00+09:00"
-  },
-  {
-   "id": "db-dbstore-tokyo-prince",
-   "game": "dragonball",
-   "product": "フュージョンワールド サイヤ人の王子",
-   "shop": "DRAGON BALL STORE TOKYO",
-   "method": "online",
-   "end": "2026-12-04T23:59:00+09:00",
-   "url": "https://livepocket.jp/e/1hooy",
-   "note": "LivePocketでWeb抽選",
-   "source": "https://www.cardchusen.com/dragonball",
-   "addedAt": "2026-11-29T08:55:00+09:00"
-  },
-  {
    "id": "pk-itoyokado-30th",
    "game": "pokemon",
    "product": "30th CELEBRATION BOX・ハドウシーカー（再販）",
@@ -335,30 +273,6 @@
    "end": "2026-12-06T23:59:00+09:00",
    "note": "店頭QR→LivePocketで応募・結果はLivePocketのみ・購入12/25〜12/27（当選券と本人確認書類）・実施しない店舗あり",
    "source": "https://nyuka-now.com/archives/2459",
-   "addedAt": "2026-12-01T08:56:00+09:00"
-  },
-  {
-   "id": "db-tsutaya-nishinasuno-rtg",
-   "game": "dragonball",
-   "product": "フュージョンワールド REACH THE GOD",
-   "shop": "TSUTAYA400号西那須野店",
-   "method": "online",
-   "end": "2026-12-04T22:00:00+09:00",
-   "url": "https://livepocket.jp/e/2mozw",
-   "note": "LivePocketで応募",
-   "source": "https://www.cardchusen.com/dragonball",
-   "addedAt": "2026-12-01T08:56:00+09:00"
-  },
-  {
-   "id": "db-ryunoshippo-umeda",
-   "game": "dragonball",
-   "product": "フュージョンワールド REACH THE GOD・地球育ちのサイヤ人・サイヤ人の王子",
-   "shop": "竜のしっぽ梅田NU茶屋町店",
-   "method": "online",
-   "end": "2026-12-04T23:59:00+09:00",
-   "url": "https://ryuunoshippo.membercard.jp/",
-   "note": "会員Web抽選・商品ごとに応募",
-   "source": "https://www.cardchusen.com/dragonball",
    "addedAt": "2026-12-01T08:56:00+09:00"
   },
   {
@@ -448,18 +362,6 @@
    "addedAt": "2026-12-02T08:56:00+09:00"
   },
   {
-   "id": "db-dorasuta-stores-rtg",
-   "game": "dragonball",
-   "product": "フュージョンワールド REACH THE GOD",
-   "shop": "ドラゴンスター各店",
-   "method": "online",
-   "end": "2026-12-04T23:59:00+09:00",
-   "url": "https://x.com/ds_ikebukur0/status/2127388447023264222",
-   "note": "会員Web抽選・本人確認あり",
-   "source": "https://www.cardchusen.com/dragonball",
-   "addedAt": "2026-12-02T08:56:00+09:00"
-  },
-  {
    "id": "db-kabos-tsuruga-rtg",
    "game": "dragonball",
    "product": "フュージョンワールド REACH THE GOD",
@@ -484,20 +386,6 @@
    "addedAt": "2026-12-02T08:56:00+09:00"
   },
   {
-   "id": "pk-dorasuta-hadou-1202",
-   "game": "pokemon",
-   "product": "拡張パック ハドウシーカー",
-   "shop": "ドラゴンスター通販",
-   "method": "online",
-   "start": "2026-12-02T22:00:00+09:00",
-   "end": "2026-12-04T23:59:00+09:00",
-   "url": "https://dorasuta.membercard.jp/lottery",
-   "note": "メンバーサービス会員の申込ページから応募・購入12/6〜12/12",
-   "result": "12/6",
-   "source": "https://nyuka-now.com/archives/2459",
-   "addedAt": "2026-12-03T08:56:00+09:00"
-  },
-  {
    "id": "pk-biccamera-hiroshima-megabrave",
    "game": "pokemon",
    "product": "メガブレイブ（1人1BOX）",
@@ -508,18 +396,6 @@
    "note": "3Fおもちゃ売場レジで応募・締切は12/5閉店まで・ビックポイントカード会員・マイナンバーカード原本が必要・購入12/13〜12/15",
    "result": "12/12",
    "source": "https://nyuka-now.com/archives/2459",
-   "addedAt": "2026-12-03T08:56:00+09:00"
-  },
-  {
-   "id": "db-kiddyland-futakotamagawa-rtg",
-   "game": "dragonball",
-   "product": "フュージョンワールド REACH THE GOD",
-   "shop": "キデイランド二子玉川店",
-   "method": "online",
-   "end": "2026-12-04T23:59:00+09:00",
-   "url": "https://livepocket.jp/e/2698v",
-   "note": "LivePocketで応募・会員・本人確認",
-   "source": "https://www.cardchusen.com/dragonball",
    "addedAt": "2026-12-03T08:56:00+09:00"
   },
   {
@@ -669,54 +545,6 @@
    "note": "3Fビックトイズで応募・締切は12/6閉店まで・ビックポイントカード会員・マイナンバーカードが必要・購入12/19〜12/20",
    "result": "12/18",
    "source": "https://nyuka-now.com/archives/97393",
-   "addedAt": "2026-12-04T08:56:00+09:00"
-  },
-  {
-   "id": "db-yamashiroya-rtg",
-   "game": "dragonball",
-   "product": "フュージョンワールド REACH THE GOD",
-   "shop": "ヤマシロヤ オンラインショップ",
-   "method": "online",
-   "end": "2026-12-04T21:30:00+09:00",
-   "url": "https://docs.google.com/forms/d/e/1FAIpQLSfFwp5QBjac6EYodX-9RKdPx_KN6lzlGXXI8UvWVYgg3gXUjg/viewform",
-   "note": "Googleフォームで応募",
-   "source": "https://www.cardchusen.com/dragonball",
-   "addedAt": "2026-12-04T08:56:00+09:00"
-  },
-  {
-   "id": "db-tsutaya-shinmei-prince",
-   "game": "dragonball",
-   "product": "フュージョンワールド サイヤ人の王子",
-   "shop": "TSUTAYA神明店",
-   "method": "online",
-   "end": "2026-12-04T23:59:00+09:00",
-   "url": "https://livepocket.jp/e/hw79y",
-   "note": "LivePocketで応募・会員・本人確認",
-   "source": "https://www.cardchusen.com/dragonball",
-   "addedAt": "2026-12-04T08:56:00+09:00"
-  },
-  {
-   "id": "db-ryunoshippo-fuse-rtg",
-   "game": "dragonball",
-   "product": "フュージョンワールド REACH THE GOD",
-   "shop": "竜のしっぽ布施店",
-   "method": "online",
-   "end": "2026-12-04T23:59:00+09:00",
-   "url": "https://ryuunoshippo.membercard.jp/",
-   "note": "会員Web抽選・本人確認",
-   "source": "https://www.cardchusen.com/dragonball",
-   "addedAt": "2026-12-04T08:56:00+09:00"
-  },
-  {
-   "id": "db-tees-utazu-rtg",
-   "game": "dragonball",
-   "product": "フュージョンワールド REACH THE GOD",
-   "shop": "ティーズ イオンタウン宇多津",
-   "method": "store",
-   "end": "2026-12-04T23:59:00+09:00",
-   "url": "https://shoplottery.e-starbox.com/lottery/entry?code=ZtGUXzkIRo",
-   "note": "e-starboxで応募・店頭受取・本人確認",
-   "source": "https://www.cardchusen.com/dragonball",
    "addedAt": "2026-12-04T08:56:00+09:00"
   },
   {
@@ -1559,6 +1387,95 @@
    "note": "X抽選",
    "source": "https://www.cardchusen.com/dragonball",
    "addedAt": "2026-12-11T08:54:00+09:00"
+  },
+  {
+   "id": "pk-pokelounge-shibuya",
+   "game": "pokemon",
+   "product": "ストームエメラルダ・ハドウシーカー",
+   "shop": "ポケモンカードラウンジ渋谷店",
+   "method": "online",
+   "start": "2026-12-11T10:00:00+09:00",
+   "end": "2026-12-13T23:59:00+09:00",
+   "note": "WEB抽選",
+   "source": "https://nyuka-now.com/archives/2459",
+   "url": "https://cloud-pass.jp/pr/79f1fb952d2c4140d78bcd116acbf3790826c9c67ef4b5d88afc50082fd67a02",
+   "addedAt": "2026-12-12T08:54:00+09:00"
+  },
+  {
+   "id": "op-officialshop-kumamoto-pcc",
+   "game": "onepiece",
+   "product": "プレミアムカードコレクション -熊本県スペシャル-",
+   "shop": "ONE PIECEカードゲーム公式ショップ 熊本店",
+   "method": "online",
+   "start": "2026-12-11T10:00:00+09:00",
+   "end": "2026-12-15T23:59:00+09:00",
+   "note": "WEB抽選・店頭受取",
+   "source": "https://nyuka-now.com/archives/97393",
+   "url": "https://bandainamco-am.co.jp/official_shop/onepiece-cardgame/news/important/20261210.html",
+   "addedAt": "2026-12-12T08:54:00+09:00"
+  },
+  {
+   "id": "op-mugiwara-st37",
+   "game": "onepiece",
+   "product": "スタートデッキ ST-37・ST-38",
+   "shop": "ONE PIECE 麦わらストア各店",
+   "method": "online",
+   "start": "2026-12-11T00:00:00+09:00",
+   "end": "2026-12-13T23:59:00+09:00",
+   "note": "LivePocketで店舗ごとに応募",
+   "source": "https://nyuka-now.com/archives/97393",
+   "url": "https://www.mugiwara-store.com/news/3231/",
+   "addedAt": "2026-12-12T08:54:00+09:00"
+  },
+  {
+   "id": "op-otakarasouko-1210",
+   "game": "onepiece",
+   "product": "世界最強の戦士【OP-17】・エクストラブースター Heroines Edition vol.2【EB-05】",
+   "shop": "お宝創庫グループ（一部店舗）",
+   "method": "app",
+   "start": "2026-12-10T12:00:00+09:00",
+   "end": "2026-12-13T23:45:00+09:00",
+   "note": "SMS認証済みアプリ会員",
+   "source": "https://nyuka-now.com/archives/97393",
+   "url": "https://www.otakarasouko.com/information/113163913/",
+   "addedAt": "2026-12-12T08:54:00+09:00"
+  },
+  {
+   "id": "op-biccamera-namba-1212",
+   "game": "onepiece",
+   "product": "OP-18・EB-05・OP-17・OP-16・OP-15・EB-03（再販）",
+   "shop": "ビックカメラなんば店",
+   "method": "store",
+   "start": "2026-12-12T10:00:00+09:00",
+   "end": "2026-12-13T20:00:00+09:00",
+   "note": "7階レジで受付・締切は12/13閉店まで（時刻は店舗で確認）",
+   "source": "https://nyuka-now.com/archives/97393",
+   "url": "https://x.com/biccamera_nanba/status/2130531916432687361",
+   "addedAt": "2026-12-12T08:54:00+09:00"
+  },
+  {
+   "id": "db-torecachampion-osu-cf",
+   "game": "dragonball",
+   "product": "フュージョンワールド CROSS FORCE",
+   "shop": "トレカチャンピオン大須店",
+   "method": "store",
+   "end": "2026-12-13T21:00:00+09:00",
+   "url": "https://x.com/Champion_osu/status/2129697392798937316",
+   "note": "会員・本人確認あり",
+   "source": "https://www.cardchusen.com/dragonball",
+   "addedAt": "2026-12-12T08:54:00+09:00"
+  },
+  {
+   "id": "db-pbandai-rtg",
+   "game": "dragonball",
+   "product": "フュージョンワールド REACH THE GOD",
+   "shop": "プレミアムバンダイ",
+   "method": "online",
+   "end": "2026-12-17T23:00:00+09:00",
+   "url": "https://p-bandai.jp/item/item-1000262775/",
+   "note": "プレバン会員",
+   "source": "https://www.cardchusen.com/dragonball",
+   "addedAt": "2026-12-12T08:54:00+09:00"
   }
  ]
 }
