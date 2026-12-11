@@ -77,3 +77,15 @@ for r in data["lotteries"]:
 cal = "\r\n".join(["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//fairtoreca//lottery//JA","CALSCALE:GREGORIAN","X-WR-CALNAME:フェアトレカ 抽選締切","X-WR-TIMEZONE:Asia/Tokyo", *ev, "END:VCALENDAR"]) + "\r\n"
 open(P("docs","calendar.ics"),"w",newline="").write(cal)
 print("calendar.ics:", len(ev), "events")
+
+# Cloudflare Web Analytics（2026-12-11 導入）：docs/ 配下の全HTMLの </body> 直前に入れる
+CF_BEACON = "<!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{\"token\": \"7f60a7cc8f544181af4621d402e37ebc\"}'></script><!-- End Cloudflare Web Analytics -->"
+for root, _, files in os.walk(P("docs")):
+    for f in files:
+        if not f.endswith(".html"): continue
+        fp = os.path.join(root, f)
+        h = open(fp, encoding="utf-8").read()
+        if "cloudflareinsights.com/beacon" in h or "</body>" not in h: continue
+        i = h.rfind("</body>")
+        open(fp, "w", encoding="utf-8").write(h[:i] + CF_BEACON + h[i:])
+print("cf analytics: ok")
