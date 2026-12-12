@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-12T08:54:00+09:00",
+ "updatedAt": "2026-12-13T08:55:00+09:00",
  "sources": "入荷Now・カード抽選.com・トレカ抽選情報・各ショップ公式",
  "lotteries": [
   {
@@ -348,20 +348,6 @@
    "addedAt": "2026-12-01T08:56:00+09:00"
   },
   {
-   "id": "op-jumpshop-st37",
-   "game": "onepiece",
-   "product": "スタートデッキ ST-37・ST-38／神の支配【OP-18】／EB-05ほか（店舗により異なる）",
-   "shop": "JUMP SHOP各店",
-   "method": "online",
-   "start": "2026-11-30T17:00:00+09:00",
-   "end": "2026-12-05T23:59:00+09:00",
-   "url": "https://livepocket.jp/p/k-xl2",
-   "note": "LivePocketの店舗ごとのページで応募（東京駅・池袋・大阪梅田・大阪天王寺・横浜ほか）",
-   "result": "12/6〜12/7",
-   "source": "https://nyuka-now.com/archives/97393",
-   "addedAt": "2026-12-02T08:56:00+09:00"
-  },
-  {
    "id": "db-kabos-tsuruga-rtg",
    "game": "dragonball",
    "product": "フュージョンワールド REACH THE GOD",
@@ -384,19 +370,6 @@
    "note": "e-starboxで応募・会員向け",
    "source": "https://www.cardchusen.com/dragonball",
    "addedAt": "2026-12-02T08:56:00+09:00"
-  },
-  {
-   "id": "pk-biccamera-hiroshima-megabrave",
-   "game": "pokemon",
-   "product": "メガブレイブ（1人1BOX）",
-   "shop": "ビックカメラ広島駅前店",
-   "method": "store",
-   "start": "2026-12-03T10:00:00+09:00",
-   "end": "2026-12-05T19:00:00+09:00",
-   "note": "3Fおもちゃ売場レジで応募・締切は12/5閉店まで・ビックポイントカード会員・マイナンバーカード原本が必要・購入12/13〜12/15",
-   "result": "12/12",
-   "source": "https://nyuka-now.com/archives/2459",
-   "addedAt": "2026-12-03T08:56:00+09:00"
   },
   {
    "id": "db-torecachampion-osu-dual",
@@ -1476,6 +1449,45 @@
    "note": "プレバン会員",
    "source": "https://www.cardchusen.com/dragonball",
    "addedAt": "2026-12-12T08:54:00+09:00"
+  },
+  {
+   "id": "op-jirafuru-st37",
+   "game": "onepiece",
+   "product": "スタートデッキ ST-37・ST-38",
+   "shop": "ジラフル各店",
+   "method": "online",
+   "start": "2026-12-11T12:00:00+09:00",
+   "end": "2026-12-13T23:59:00+09:00",
+   "note": "LivePocketで応募",
+   "source": "https://nyuka-now.com/archives/97393",
+   "url": "https://livepocket.jp/p/puf0p",
+   "addedAt": "2026-12-13T08:55:00+09:00"
+  },
+  {
+   "id": "db-kiddyland-fujimi-rtg-1212",
+   "game": "dragonball",
+   "product": "フュージョンワールド REACH THE GOD",
+   "shop": "キデイランド ららぽーと富士見店",
+   "method": "store",
+   "end": "2026-12-14T23:59:00+09:00",
+   "url": "https://livepocket.jp/e/dyv17",
+   "note": "LivePocketで購入券抽選・店頭受取",
+   "source": "https://www.cardchusen.com/dragonball",
+   "start": "2026-12-12T10:00:00+09:00",
+   "addedAt": "2026-12-13T08:55:00+09:00"
+  },
+  {
+   "id": "db-kiddyland-fujimi-boh-1212",
+   "game": "dragonball",
+   "product": "フュージョンワールド BRIGHTNESS OF HOPE・スタートデッキex 気の躍動・進化の境地",
+   "shop": "キデイランド ららぽーと富士見店",
+   "method": "store",
+   "end": "2026-12-14T23:59:00+09:00",
+   "url": "https://livepocket.jp/e/y0wka",
+   "note": "LivePocketで購入券抽選・店頭受取・スタートデッキex「進化の境地」は https://livepocket.jp/e/utt0b 、「気の躍動」は https://livepocket.jp/e/q2spf",
+   "source": "https://www.cardchusen.com/dragonball",
+   "start": "2026-12-12T10:00:00+09:00",
+   "addedAt": "2026-12-13T08:55:00+09:00"
   }
  ]
 }
