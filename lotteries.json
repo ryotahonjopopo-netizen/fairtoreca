@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-15T08:53:00+09:00",
+ "updatedAt": "2026-12-16T08:53:00+09:00",
  "sources": "入荷Now・カード抽選.com・トレカ抽選情報・各ショップ公式",
  "lotteries": [
   {
@@ -239,30 +239,6 @@
    "addedAt": "2026-12-01T08:56:00+09:00"
   },
   {
-   "id": "db-dmm-1208",
-   "game": "dragonball",
-   "product": "フュージョンワールド BRIGHTNESS OF HOPE・CROSS FORCE・DUAL EVOLUTION・STORY BOOSTER 01",
-   "shop": "DMM通販",
-   "method": "online",
-   "end": "2026-12-08T15:00:00+09:00",
-   "url": "https://www.dmm.com/mono/hobby/-/detail/=/cid=c260900655_lo2609_2/",
-   "note": "会員Web抽選・商品ごとに応募（CROSS FORCE https://www.dmm.com/mono/hobby/-/detail/=/cid=c261000139_lo2610/ ・DUAL EVOLUTION https://www.dmm.com/mono/hobby/-/detail/=/cid=c260803458_lo2609/ ・STORY BOOSTER 01 https://www.dmm.com/mono/hobby/-/detail/=/cid=c260400162_lo2609/ ）",
-   "source": "https://www.cardchusen.com/dragonball",
-   "addedAt": "2026-12-03T08:56:00+09:00"
-  },
-  {
-   "id": "db-bookoff-konosufukiage-rtg",
-   "game": "dragonball",
-   "product": "フュージョンワールド REACH THE GOD",
-   "shop": "ブックオフ鴻巣吹上店",
-   "method": "online",
-   "end": "2026-12-08T23:59:00+09:00",
-   "url": "https://x.com/bookoff_kounosu/status/2127976646749896808",
-   "note": "Xで応募（SNS抽選）",
-   "source": "https://www.cardchusen.com/dragonball",
-   "addedAt": "2026-12-03T08:56:00+09:00"
-  },
-  {
    "id": "pk-dmm-myca-30th",
    "game": "pokemon",
    "product": "30th CELEBRATION BOX",
@@ -290,33 +266,6 @@
    "addedAt": "2026-12-04T08:56:00+09:00"
   },
   {
-   "id": "op-dmm-1208",
-   "game": "onepiece",
-   "product": "神の支配【OP-18】・世界最強の戦士【OP-17】・EB-05・EB-03・ST-30（BOX）",
-   "shop": "DMM通販",
-   "method": "online",
-   "start": "2026-12-02T15:00:00+09:00",
-   "end": "2026-12-08T15:00:00+09:00",
-   "url": "https://www.dmm.com/mono/hobby/-/detail/=/cid=c260903634_lo2609/",
-   "note": "クリスマスホビーBOX抽選・商品ごとに応募・当選者に12/10から4日以内にメール",
-   "source": "https://nyuka-now.com/archives/97393",
-   "addedAt": "2026-12-04T08:56:00+09:00"
-  },
-  {
-   "id": "pk-amiami-1204",
-   "game": "pokemon",
-   "product": "30th CELEBRATION・ストームエメラルダ・ニンジャスピナー・メガシンフォニア・メガブレイブ・30th カードセット9種（再販）",
-   "shop": "あみあみ",
-   "method": "online",
-   "start": "2026-12-04T13:00:00+09:00",
-   "end": "2026-12-08T13:59:00+09:00",
-   "note": "2025/12/4〜2026/12/3にamiami.jpで5,000円以上の購入＋メルマガ購読が条件・当選者にメール",
-   "source": "https://nyuka-now.com/archives/2459",
-   "url": "https://form.amiami.jp/draw20261204",
-   "result": "12/10",
-   "addedAt": "2026-12-05T08:57:00+09:00"
-  },
-  {
    "id": "op-famima-eb06",
    "game": "onepiece",
    "product": "エクストラブースター EAST BLUE【EB-06】",
@@ -341,18 +290,6 @@
    "note": "Web抽選・結果は12月中旬",
    "source": "https://nyuka-now.com/archives/97393",
    "url": "https://p-bandai.jp/item/item-1000262408/",
-   "addedAt": "2026-12-05T08:57:00+09:00"
-  },
-  {
-   "id": "db-tsutaya-koriyama-rtg",
-   "game": "dragonball",
-   "product": "フュージョンワールド REACH THE GOD",
-   "shop": "TSUTAYAイオンタウン郡山店",
-   "method": "online",
-   "end": "2026-12-08T23:59:00+09:00",
-   "url": "https://x.com/tsutaya_atk_tcg/status/2128640427050066100",
-   "note": "Xで応募（X抽選）",
-   "source": "https://www.cardchusen.com/dragonball",
    "addedAt": "2026-12-05T08:57:00+09:00"
   },
   {
@@ -451,30 +388,6 @@
    "note": "店頭ポスターのQRからLivePocketで応募・300円以上のレシートが必要",
    "source": "https://nyuka-now.com/archives/2459",
    "url": "https://x.com/YS_INFO/",
-   "addedAt": "2026-12-07T08:56:00+09:00"
-  },
-  {
-   "id": "db-bigmagic-ikebukuro-rtg",
-   "game": "dragonball",
-   "product": "フュージョンワールド REACH THE GOD",
-   "shop": "BIGMAGIC池袋店",
-   "method": "store",
-   "end": "2026-12-08T23:59:00+09:00",
-   "url": "https://livepocket.jp/e/ezf2c",
-   "note": "LivePocketで抽選・現金のみ店頭購入12/12〜12/15・BANDAI TCG+の顔写真と11/1〜12/5の大会参加記録が必要",
-   "source": "https://www.cardchusen.com/dragonball",
-   "addedAt": "2026-12-07T08:56:00+09:00"
-  },
-  {
-   "id": "db-batoloco-shibuya-rtg",
-   "game": "dragonball",
-   "product": "フュージョンワールド REACH THE GOD",
-   "shop": "バトロコsatellite渋谷駅前店",
-   "method": "store",
-   "end": "2026-12-08T21:00:00+09:00",
-   "url": "https://docs.google.com/forms/d/e/1FAIpQLSdELk0ITFsXocL4qnMhmkyyHl0xLh3rqgdT5mJhOoUwQksGQQ/viewform",
-   "note": "Googleフォームで応募・購入は12/12 10:00〜21:00のみ",
-   "source": "https://www.cardchusen.com/dragonball",
    "addedAt": "2026-12-07T08:56:00+09:00"
   },
   {
@@ -973,6 +886,57 @@
    "note": "会員・本人確認あり",
    "source": "https://www.cardchusen.com/dragonball",
    "addedAt": "2026-12-15T08:53:00+09:00"
+  },
+  {
+   "id": "pk-hobbysta-30th-1215",
+   "game": "pokemon",
+   "product": "30th CELEBRATION BOX",
+   "shop": "ホビーステーション",
+   "method": "online",
+   "start": "2026-12-15T12:00:00+09:00",
+   "end": "2026-12-17T23:59:00+09:00",
+   "note": "LivePocketで応募",
+   "source": "https://nyuka-now.com/archives/2459",
+   "url": "https://livepocket.jp/e/4b2ri",
+   "addedAt": "2026-12-16T08:53:00+09:00"
+  },
+  {
+   "id": "op-yamada-eb06",
+   "game": "onepiece",
+   "product": "エクストラブースター EAST BLUE【EB-06】",
+   "shop": "ヤマダデンキ",
+   "method": "app",
+   "start": "2026-12-14T23:00:00+09:00",
+   "end": "2026-12-16T23:59:00+09:00",
+   "note": "ヤマダデジタル会員アプリから応募",
+   "source": "https://nyuka-now.com/archives/97393",
+   "url": "https://www.yamada-denki.jp/service/pointservice/digital-kaiin.html",
+   "addedAt": "2026-12-16T08:53:00+09:00"
+  },
+  {
+   "id": "op-pbandai-eb06",
+   "game": "onepiece",
+   "product": "エクストラブースター EAST BLUE【EB-06】",
+   "shop": "プレミアムバンダイ",
+   "method": "online",
+   "start": "2026-12-15T12:00:00+09:00",
+   "end": "2026-12-21T23:00:00+09:00",
+   "note": "プレバン会員",
+   "source": "https://nyuka-now.com/archives/97393",
+   "url": "https://p-bandai.jp/item/item-1000262950/",
+   "addedAt": "2026-12-16T08:53:00+09:00"
+  },
+  {
+   "id": "db-rirai-fukushima-rtg-1216",
+   "game": "dragonball",
+   "product": "フュージョンワールド REACH THE GOD",
+   "shop": "カードゲームショップ りらい（福島）",
+   "method": "online",
+   "end": "2026-12-16T23:59:00+09:00",
+   "url": "https://x.com/LitaikaiR/status/2132675547339935954",
+   "note": "X抽選",
+   "source": "https://www.cardchusen.com/dragonball",
+   "addedAt": "2026-12-16T08:53:00+09:00"
   }
  ]
 }
