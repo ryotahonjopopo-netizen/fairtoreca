@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T08:53:00+09:00",
+ "updatedAt": "2026-12-17T08:53:00+09:00",
  "sources": "入荷Now・カード抽選.com・トレカ抽選情報・各ショップ公式",
  "lotteries": [
   {
@@ -239,33 +239,6 @@
    "addedAt": "2026-12-01T08:56:00+09:00"
   },
   {
-   "id": "pk-dmm-myca-30th",
-   "game": "pokemon",
-   "product": "30th CELEBRATION BOX",
-   "shop": "DMMマイカ",
-   "method": "online",
-   "start": "2026-12-03T17:00:00+09:00",
-   "end": "2026-12-09T23:59:00+09:00",
-   "url": "https://myca.dmm.com/campaign/30thbox-dec03",
-   "note": "DMMマイカ会員・1人1BOX",
-   "result": "12/10頃",
-   "source": "https://nyuka-now.com/archives/2459",
-   "addedAt": "2026-12-04T08:56:00+09:00"
-  },
-  {
-   "id": "pk-gangi-stellar-deckbuild",
-   "game": "pokemon",
-   "product": "デッキビルドBOX ステラミラクル",
-   "shop": "ガンギHOBBYSHOP",
-   "method": "online",
-   "start": "2026-12-03T14:00:00+09:00",
-   "end": "2026-12-09T23:59:00+09:00",
-   "url": "https://www.gangi.co.jp/blog/drawsale-726",
-   "note": "会員限定・X @MS_GANGI のフォローと対象ポストのリポストが条件・当選者のみメール",
-   "source": "https://nyuka-now.com/archives/2459",
-   "addedAt": "2026-12-04T08:56:00+09:00"
-  },
-  {
    "id": "op-famima-eb06",
    "game": "onepiece",
    "product": "エクストラブースター EAST BLUE【EB-06】",
@@ -318,30 +291,6 @@
    "addedAt": "2026-12-06T08:57:00+09:00"
   },
   {
-   "id": "db-zest-sagamihara-rtg",
-   "game": "dragonball",
-   "product": "フュージョンワールド REACH THE GOD",
-   "shop": "ゼスト相模原店 トレカ館",
-   "method": "online",
-   "end": "2026-12-09T23:59:00+09:00",
-   "url": "https://x.com/zest_sgm_toreca/status/2128817846033523035",
-   "note": "X抽選・応募方法は店舗のXで確認",
-   "source": "https://www.cardchusen.com/dragonball",
-   "addedAt": "2026-12-06T08:57:00+09:00"
-  },
-  {
-   "id": "db-bookoff-lalaportbay-rtg",
-   "game": "dragonball",
-   "product": "フュージョンワールド REACH THE GOD",
-   "shop": "ブックオフスーパーバザー ららぽーとTOKYO-BAY North Gate店",
-   "method": "online",
-   "end": "2026-12-09T23:59:00+09:00",
-   "url": "https://x.com/bookoff_LaLa/status/2129089672504828214",
-   "note": "会員・本人確認あり・応募方法は店舗のXで確認",
-   "source": "https://www.cardchusen.com/dragonball",
-   "addedAt": "2026-12-06T08:57:00+09:00"
-  },
-  {
    "id": "db-tcpit-nagano-rtg",
    "game": "dragonball",
    "product": "フュージョンワールド REACH THE GOD",
@@ -378,45 +327,6 @@
    "addedAt": "2026-12-06T08:57:00+09:00"
   },
   {
-   "id": "pk-yellowsubmarine-1206",
-   "game": "pokemon",
-   "product": "ニンジャスピナー・ストームエメラルダ",
-   "shop": "イエローサブマリン各店",
-   "method": "store",
-   "start": "2026-12-06T10:00:00+09:00",
-   "end": "2026-12-09T20:00:00+09:00",
-   "note": "店頭ポスターのQRからLivePocketで応募・300円以上のレシートが必要",
-   "source": "https://nyuka-now.com/archives/2459",
-   "url": "https://x.com/YS_INFO/",
-   "addedAt": "2026-12-07T08:56:00+09:00"
-  },
-  {
-   "id": "db-tierone-rtg",
-   "game": "dragonball",
-   "product": "フュージョンワールド REACH THE GOD・地球育ちのサイヤ人・サイヤ人の王子",
-   "shop": "ティアワン 渋谷・浜松",
-   "method": "store",
-   "end": "2026-12-09T23:59:00+09:00",
-   "url": "https://docs.google.com/forms/d/e/1FAIpQLSepeHd_ziIgkGxqqFtRmCeZMNNKs2xs_kPz1qD3H6H9cTZqXA/viewform",
-   "note": "Googleフォームで応募",
-   "source": "https://www.cardchusen.com/dragonball",
-   "addedAt": "2026-12-07T08:56:00+09:00"
-  },
-  {
-   "id": "pk-aeonstyle-1208",
-   "game": "pokemon",
-   "product": "ムニキスゼロ・ニンジャスピナー・ハドウシーカー 30パックセット（再販）",
-   "shop": "イオンスタイルオンライン",
-   "method": "online",
-   "start": "2026-12-08T11:00:00+09:00",
-   "end": "2026-12-09T23:59:00+09:00",
-   "note": "WEB抽選・当選者はオンライン購入",
-   "source": "https://nyuka-now.com/archives/2459",
-   "url": "https://aeonretail.com/Page/k-lottery_pokemon_set.aspx",
-   "result": "12/14 12:00頃",
-   "addedAt": "2026-12-08T08:55:00+09:00"
-  },
-  {
    "id": "pk-itoyokado-1211",
    "game": "pokemon",
    "product": "30th CELEBRATION BOX・ストームエメラルダ",
@@ -440,18 +350,6 @@
    "source": "https://nyuka-now.com/archives/97393",
    "url": "https://ryuunoshippo.membercard.jp/",
    "result": "12/16 17:00〜18:00頃",
-   "addedAt": "2026-12-08T08:55:00+09:00"
-  },
-  {
-   "id": "db-batoloco-akita-rtg",
-   "game": "dragonball",
-   "product": "フュージョンワールド REACH THE GOD",
-   "shop": "TCバトロコ秋田駅前",
-   "method": "store",
-   "end": "2026-12-09T23:00:00+09:00",
-   "url": "https://docs.google.com/forms/d/e/1FAIpQLSfnnVBpUPSyqoqHGqlS4_bJuHD2SlI4kfSnG2_gexk2pITAMA/viewform",
-   "note": "Googleフォームで応募・店頭購入12/12〜12/14",
-   "source": "https://www.cardchusen.com/dragonball",
    "addedAt": "2026-12-08T08:55:00+09:00"
   },
   {
@@ -540,19 +438,6 @@
    "end": "2026-12-10T23:59:00+09:00",
    "note": "iAEONアプリで応募・店舗受取",
    "source": "https://nyuka-now.com/archives/97393",
-   "addedAt": "2026-12-09T08:55:00+09:00"
-  },
-  {
-   "id": "op-yamada-1207",
-   "game": "onepiece",
-   "product": "決戦の刻【OP-16】・世界最強の戦士【OP-17】・EB-05",
-   "shop": "ヤマダデンキ（ヤマダデジタル会員アプリ）",
-   "method": "app",
-   "start": "2026-12-07T23:00:00+09:00",
-   "end": "2026-12-09T23:59:00+09:00",
-   "note": "ヤマダデジタル会員アプリから応募",
-   "source": "https://nyuka-now.com/archives/97393",
-   "url": "https://www.yamada-denki.jp/service/pointservice/digital-kaiin.html",
    "addedAt": "2026-12-09T08:55:00+09:00"
   },
   {
@@ -937,6 +822,32 @@
    "note": "X抽選",
    "source": "https://www.cardchusen.com/dragonball",
    "addedAt": "2026-12-16T08:53:00+09:00"
+  },
+  {
+   "id": "op-dorasuta-op18",
+   "game": "onepiece",
+   "product": "ブースターパック 神の支配【OP-18】",
+   "shop": "ドラゴンスター通販",
+   "method": "online",
+   "start": "2026-12-15T22:00:00+09:00",
+   "end": "2026-12-18T23:59:00+09:00",
+   "note": "ドラスタ会員・WEB抽選（当選後は店頭販売）",
+   "source": "https://nyuka-now.com/archives/97393",
+   "url": "https://dorasuta.membercard.jp/lottery",
+   "addedAt": "2026-12-17T08:53:00+09:00"
+  },
+  {
+   "id": "op-dorasuta-op17",
+   "game": "onepiece",
+   "product": "ブースターパック 世界最強の戦士【OP-17】",
+   "shop": "ドラゴンスター通販",
+   "method": "online",
+   "start": "2026-12-15T22:00:00+09:00",
+   "end": "2026-12-18T23:59:00+09:00",
+   "note": "ドラスタ会員・WEB抽選（当選後は店頭販売）",
+   "source": "https://nyuka-now.com/archives/97393",
+   "url": "https://dorasuta.membercard.jp/lottery",
+   "addedAt": "2026-12-17T08:53:00+09:00"
   }
  ]
 }
