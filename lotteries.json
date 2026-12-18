@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T08:53:00+09:00",
+ "updatedAt": "2026-12-19T08:54:00+09:00",
  "sources": "入荷Now・カード抽選.com・トレカ抽選情報・各ショップ公式",
  "lotteries": [
   {
@@ -239,20 +239,6 @@
    "addedAt": "2026-12-08T08:55:00+09:00"
   },
   {
-   "id": "op-ryunoshippo-st37",
-   "game": "onepiece",
-   "product": "スタートデッキ ST-37・ST-38",
-   "shop": "竜のしっぽ各店（大阪梅田・梅田NU茶屋町・布施・姫路）",
-   "method": "online",
-   "start": "2026-12-06T22:00:00+09:00",
-   "end": "2026-12-11T23:59:00+09:00",
-   "note": "竜のしっぽモバイル会員・当選者は店頭で購入12/19〜12/21",
-   "source": "https://nyuka-now.com/archives/97393",
-   "url": "https://ryuunoshippo.membercard.jp/",
-   "result": "12/16 17:00〜18:00頃",
-   "addedAt": "2026-12-08T08:55:00+09:00"
-  },
-  {
    "id": "pk-shimamura-1208",
    "game": "pokemon",
    "product": "30th CELEBRATION BOX・ハドウシーカー・ストームエメラルダ・ニンジャスピナー・ムニキスゼロ",
@@ -303,19 +289,6 @@
    "source": "https://nyuka-now.com/archives/97393",
    "url": "https://p-bandai.jp/item/item-1000262353/",
    "addedAt": "2026-12-09T08:55:00+09:00"
-  },
-  {
-   "id": "pk-dorasuta-ninja-1209",
-   "game": "pokemon",
-   "product": "ニンジャスピナー",
-   "shop": "ドラゴンスター通販",
-   "method": "online",
-   "start": "2026-12-09T22:00:00+09:00",
-   "end": "2026-12-11T23:59:00+09:00",
-   "note": "ドラスタ会員・WEB抽選",
-   "source": "https://nyuka-now.com/archives/2459",
-   "url": "https://dorasuta.membercard.jp/lottery",
-   "addedAt": "2026-12-10T08:54:00+09:00"
   },
   {
    "id": "op-furuichi-st37",
@@ -380,30 +353,6 @@
    "note": "会員限定エントリーフォーム",
    "source": "https://nyuka-now.com/archives/2459",
    "url": "https://www.gangi.co.jp/blog/drawsale-729",
-   "addedAt": "2026-12-11T08:54:00+09:00"
-  },
-  {
-   "id": "db-mint-sendai-rtg",
-   "game": "dragonball",
-   "product": "フュージョンワールド REACH THE GOD",
-   "shop": "ミント仙台店",
-   "method": "online",
-   "end": "2026-12-11T12:00:00+09:00",
-   "url": "https://x.com/mintsendai/status/2128655529375629650",
-   "note": "X応募・本人確認あり",
-   "source": "https://www.cardchusen.com/dragonball",
-   "addedAt": "2026-12-11T08:54:00+09:00"
-  },
-  {
-   "id": "db-rirai-fukushima-rtg",
-   "game": "dragonball",
-   "product": "フュージョンワールド REACH THE GOD",
-   "shop": "カードゲームショップ りらい（福島）",
-   "method": "online",
-   "end": "2026-12-11T23:59:00+09:00",
-   "url": "https://x.com/LitaikaiR/status/2130838383882891491",
-   "note": "X抽選",
-   "source": "https://www.cardchusen.com/dragonball",
    "addedAt": "2026-12-11T08:54:00+09:00"
   },
   {
@@ -725,6 +674,108 @@
    "note": "本人確認あり・Web抽選",
    "source": "https://www.cardchusen.com/dragonball",
    "addedAt": "2026-12-18T08:53:00+09:00"
+  },
+  {
+   "id": "pk-yamashiroya-hadou",
+   "game": "pokemon",
+   "product": "ハドウシーカー",
+   "shop": "ヤマシロヤ オンラインショップ",
+   "method": "online",
+   "start": "2026-12-18T22:00:00+09:00",
+   "end": "2026-12-20T22:00:00+09:00",
+   "note": "Googleフォーム・オンラインショップ会員番号が必要・1世帯1回",
+   "source": "https://nyuka-now.com/archives/2459",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSc5bkjpEUuMUVV03mqMS9jRtgCO2gnkCoYHKhdpt1LKqEXWqg/viewform",
+   "addedAt": "2026-12-19T08:54:00+09:00"
+  },
+  {
+   "id": "pk-itoyokado-30th",
+   "game": "pokemon",
+   "product": "30th CELEBRATION BOX",
+   "shop": "イトーヨーカドー・アリオ（一部店舗）",
+   "method": "store",
+   "start": "2026-12-18T10:00:00+09:00",
+   "end": "2026-12-20T23:59:00+09:00",
+   "note": "店頭のQRコードからLivePocketで応募・購入時に本人確認",
+   "source": "https://nyuka-now.com/archives/2459",
+   "addedAt": "2026-12-19T08:54:00+09:00"
+  },
+  {
+   "id": "pk-fullcomp-30th",
+   "game": "pokemon",
+   "product": "30th CELEBRATION BOX",
+   "shop": "フルコンプ（一部店舗）",
+   "method": "online",
+   "start": "2026-12-18T13:28:00+09:00",
+   "end": "2026-12-20T23:59:00+09:00",
+   "note": "LivePocket・当選店舗で受け取り",
+   "source": "https://nyuka-now.com/archives/2459",
+   "url": "https://livepocket.jp/e/leuru",
+   "addedAt": "2026-12-19T08:54:00+09:00"
+  },
+  {
+   "id": "pk-hobbysta-hadou-1218",
+   "game": "pokemon",
+   "product": "ハドウシーカー",
+   "shop": "ホビーステーション",
+   "method": "online",
+   "start": "2026-12-18T12:00:00+09:00",
+   "end": "2026-12-20T23:59:00+09:00",
+   "note": "LivePocket・マイナンバーカードで本人確認・1店舗のみ・受け取りは店頭",
+   "source": "https://nyuka-now.com/archives/2459",
+   "url": "https://livepocket.jp/e/xelyi",
+   "addedAt": "2026-12-19T08:54:00+09:00"
+  },
+  {
+   "id": "pk-pokelounge-shibuya-30th-1218",
+   "game": "pokemon",
+   "product": "30th CELEBRATION BOX",
+   "shop": "ポケモンカードラウンジ渋谷店",
+   "method": "online",
+   "start": "2026-12-18T10:00:00+09:00",
+   "end": "2026-12-20T23:59:00+09:00",
+   "note": "CLOUD PASSで応募・受け取り時に本人確認",
+   "source": "https://nyuka-now.com/archives/2459",
+   "url": "https://cloud-pass.jp/pr/7d2368001cf6752cf8f21a441fbba013534eb7b1cb67dbabeccf35bc14f63b5a",
+   "addedAt": "2026-12-19T08:54:00+09:00"
+  },
+  {
+   "id": "pk-ganryu-akiba-1219",
+   "game": "pokemon",
+   "product": "メガシンフォニア・メガブレイブ・MEGAドリームex・30th CELEBRATION",
+   "shop": "Ganryu秋葉原店",
+   "method": "store",
+   "start": "2026-12-19T10:00:00+09:00",
+   "end": "2026-12-22T20:59:00+09:00",
+   "note": "店頭抽選・詳しくは店内の案内",
+   "source": "https://nyuka-now.com/archives/2459",
+   "addedAt": "2026-12-19T08:54:00+09:00"
+  },
+  {
+   "id": "op-officialshop-dexta-op18",
+   "game": "onepiece",
+   "product": "ブースターパック 神の支配【OP-18】",
+   "shop": "ONE PIECEカードゲーム公式ショップ・デクスタ各店",
+   "method": "online",
+   "start": "2026-12-18T10:00:00+09:00",
+   "end": "2026-12-22T23:59:00+09:00",
+   "note": "ナムコパークスでWeb抽選・店頭販売",
+   "source": "https://nyuka-now.com/archives/97393",
+   "url": "https://parks2.bandainamco-am.co.jp/category/ECCL00000062/",
+   "addedAt": "2026-12-19T08:54:00+09:00"
+  },
+  {
+   "id": "op-otakarasouko-1217",
+   "game": "onepiece",
+   "product": "決戦の刻【OP-16】・神の支配【OP-18】",
+   "shop": "お宝創庫グループ（一部店舗）",
+   "method": "app",
+   "start": "2026-12-17T12:00:00+09:00",
+   "end": "2026-12-20T23:45:00+09:00",
+   "note": "SMS認証済みアプリ会員・1年以内の売買履歴が必要",
+   "source": "https://nyuka-now.com/archives/97393",
+   "url": "https://www.otakarasouko.com/information/114293531/",
+   "addedAt": "2026-12-19T08:54:00+09:00"
   }
  ]
 }
