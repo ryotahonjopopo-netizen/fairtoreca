@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T08:54:00+09:00",
+ "updatedAt": "2026-12-20T08:54:00+09:00",
  "sources": "入荷Now・カード抽選.com・トレカ抽選情報・各ショップ公式",
  "lotteries": [
   {
@@ -776,6 +776,19 @@
    "source": "https://nyuka-now.com/archives/97393",
    "url": "https://www.otakarasouko.com/information/114293531/",
    "addedAt": "2026-12-19T08:54:00+09:00"
+  },
+  {
+   "id": "pk-pao-30th-1219",
+   "game": "pokemon",
+   "product": "30th CELEBRATION BOX",
+   "shop": "竜星のPAO 各店",
+   "method": "online",
+   "start": "2026-12-19T12:00:00+09:00",
+   "end": "2026-12-20T23:59:00+09:00",
+   "note": "LivePocket・1店舗のみ・当選後は店頭で購入",
+   "source": "https://nyuka-now.com/archives/2459",
+   "url": "https://livepocket.jp/e/zbxfr",
+   "addedAt": "2026-12-20T08:54:00+09:00"
   }
  ]
 }
