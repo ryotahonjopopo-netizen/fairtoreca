@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T08:54:00+09:00",
+ "updatedAt": "2026-12-21T08:53:00+09:00",
  "sources": "入荷Now・カード抽選.com・トレカ抽選情報・各ショップ公式",
  "lotteries": [
   {
@@ -227,31 +227,6 @@
    "addedAt": "2026-11-26T08:55:00+09:00"
   },
   {
-   "id": "pk-itoyokado-1211",
-   "game": "pokemon",
-   "product": "30th CELEBRATION BOX・ストームエメラルダ",
-   "shop": "イトーヨーカドー・アリオ（一部店舗）",
-   "method": "store",
-   "start": "2026-12-11T10:00:00+09:00",
-   "end": "2026-12-13T23:59:00+09:00",
-   "note": "店頭のQRからLivePocketで応募・一部店舗のみ",
-   "source": "https://nyuka-now.com/archives/2459",
-   "addedAt": "2026-12-08T08:55:00+09:00"
-  },
-  {
-   "id": "pk-shimamura-1208",
-   "game": "pokemon",
-   "product": "30th CELEBRATION BOX・ハドウシーカー・ストームエメラルダ・ニンジャスピナー・ムニキスゼロ",
-   "shop": "しまむらパーク（しまむらアプリ）",
-   "method": "app",
-   "start": "2026-12-08T13:00:00+09:00",
-   "end": "2026-12-13T23:00:00+09:00",
-   "note": "しまむらアプリ会員・応募にチケットが必要",
-   "source": "https://nyuka-now.com/archives/2459",
-   "url": "https://www.shop-shimamura.com/disp/itemlist/?q=%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89&b=shimamura",
-   "addedAt": "2026-12-09T08:55:00+09:00"
-  },
-  {
    "id": "pk-rakutenbooks-1211",
    "game": "pokemon",
    "product": "30th CELEBRATION BOX・カードセット9種・ハドウシーカー・ストームエメラルダ・ニンジャスピナー・ムニキスゼロ・スペシャルデッキセットMEGA",
@@ -289,32 +264,6 @@
    "source": "https://nyuka-now.com/archives/97393",
    "url": "https://p-bandai.jp/item/item-1000262353/",
    "addedAt": "2026-12-09T08:55:00+09:00"
-  },
-  {
-   "id": "op-furuichi-st37",
-   "game": "onepiece",
-   "product": "スタートデッキ ST-37・ST-38",
-   "shop": "古本市場・ふるいち",
-   "method": "online",
-   "start": "2026-12-08T23:00:00+09:00",
-   "end": "2026-12-13T23:00:00+09:00",
-   "note": "WEB抽選・当選者は店頭で購入",
-   "source": "https://nyuka-now.com/archives/97393",
-   "url": "https://www.furu1.net/news/news_information/wpcg20261219",
-   "addedAt": "2026-12-10T08:54:00+09:00"
-  },
-  {
-   "id": "op-desta-eb05",
-   "game": "onepiece",
-   "product": "エクストラブースター Heroines Edition vol.2【EB-05】",
-   "shop": "ONE PIECEオフィシャルショップ・デクスタ各店",
-   "method": "online",
-   "start": "2026-12-09T10:00:00+09:00",
-   "end": "2026-12-13T23:59:00+09:00",
-   "note": "WEB抽選・店舗受取",
-   "source": "https://nyuka-now.com/archives/97393",
-   "url": "https://parks2.bandainamco-am.co.jp/category/ECCL00000061/",
-   "addedAt": "2026-12-10T08:54:00+09:00"
   },
   {
    "id": "op-rakutenbooks-1211",
@@ -356,19 +305,6 @@
    "addedAt": "2026-12-11T08:54:00+09:00"
   },
   {
-   "id": "pk-pokelounge-shibuya",
-   "game": "pokemon",
-   "product": "ストームエメラルダ・ハドウシーカー",
-   "shop": "ポケモンカードラウンジ渋谷店",
-   "method": "online",
-   "start": "2026-12-11T10:00:00+09:00",
-   "end": "2026-12-13T23:59:00+09:00",
-   "note": "WEB抽選",
-   "source": "https://nyuka-now.com/archives/2459",
-   "url": "https://cloud-pass.jp/pr/79f1fb952d2c4140d78bcd116acbf3790826c9c67ef4b5d88afc50082fd67a02",
-   "addedAt": "2026-12-12T08:54:00+09:00"
-  },
-  {
    "id": "op-officialshop-kumamoto-pcc",
    "game": "onepiece",
    "product": "プレミアムカードコレクション -熊本県スペシャル-",
@@ -382,57 +318,6 @@
    "addedAt": "2026-12-12T08:54:00+09:00"
   },
   {
-   "id": "op-mugiwara-st37",
-   "game": "onepiece",
-   "product": "スタートデッキ ST-37・ST-38",
-   "shop": "ONE PIECE 麦わらストア各店",
-   "method": "online",
-   "start": "2026-12-11T00:00:00+09:00",
-   "end": "2026-12-13T23:59:00+09:00",
-   "note": "LivePocketで店舗ごとに応募",
-   "source": "https://nyuka-now.com/archives/97393",
-   "url": "https://www.mugiwara-store.com/news/3231/",
-   "addedAt": "2026-12-12T08:54:00+09:00"
-  },
-  {
-   "id": "op-otakarasouko-1210",
-   "game": "onepiece",
-   "product": "世界最強の戦士【OP-17】・エクストラブースター Heroines Edition vol.2【EB-05】",
-   "shop": "お宝創庫グループ（一部店舗）",
-   "method": "app",
-   "start": "2026-12-10T12:00:00+09:00",
-   "end": "2026-12-13T23:45:00+09:00",
-   "note": "SMS認証済みアプリ会員",
-   "source": "https://nyuka-now.com/archives/97393",
-   "url": "https://www.otakarasouko.com/information/113163913/",
-   "addedAt": "2026-12-12T08:54:00+09:00"
-  },
-  {
-   "id": "op-biccamera-namba-1212",
-   "game": "onepiece",
-   "product": "OP-18・EB-05・OP-17・OP-16・OP-15・EB-03（再販）",
-   "shop": "ビックカメラなんば店",
-   "method": "store",
-   "start": "2026-12-12T10:00:00+09:00",
-   "end": "2026-12-13T20:00:00+09:00",
-   "note": "7階レジで受付・締切は12/13閉店まで（時刻は店舗で確認）",
-   "source": "https://nyuka-now.com/archives/97393",
-   "url": "https://x.com/biccamera_nanba/status/2130531916432687361",
-   "addedAt": "2026-12-12T08:54:00+09:00"
-  },
-  {
-   "id": "db-torecachampion-osu-cf",
-   "game": "dragonball",
-   "product": "フュージョンワールド CROSS FORCE",
-   "shop": "トレカチャンピオン大須店",
-   "method": "store",
-   "end": "2026-12-13T21:00:00+09:00",
-   "url": "https://x.com/Champion_osu/status/2129697392798937316",
-   "note": "会員・本人確認あり",
-   "source": "https://www.cardchusen.com/dragonball",
-   "addedAt": "2026-12-12T08:54:00+09:00"
-  },
-  {
    "id": "db-pbandai-rtg",
    "game": "dragonball",
    "product": "フュージョンワールド REACH THE GOD",
@@ -443,19 +328,6 @@
    "note": "プレバン会員",
    "source": "https://www.cardchusen.com/dragonball",
    "addedAt": "2026-12-12T08:54:00+09:00"
-  },
-  {
-   "id": "op-jirafuru-st37",
-   "game": "onepiece",
-   "product": "スタートデッキ ST-37・ST-38",
-   "shop": "ジラフル各店",
-   "method": "online",
-   "start": "2026-12-11T12:00:00+09:00",
-   "end": "2026-12-13T23:59:00+09:00",
-   "note": "LivePocketで応募",
-   "source": "https://nyuka-now.com/archives/97393",
-   "url": "https://livepocket.jp/p/puf0p",
-   "addedAt": "2026-12-13T08:55:00+09:00"
   },
   {
    "id": "db-kiddyland-fujimi-rtg-1212",
@@ -789,6 +661,80 @@
    "source": "https://nyuka-now.com/archives/2459",
    "url": "https://livepocket.jp/e/zbxfr",
    "addedAt": "2026-12-20T08:54:00+09:00"
+  },
+  {
+   "id": "pk-dorasuta-30th-1220",
+   "game": "pokemon",
+   "product": "30th CELEBRATION BOX",
+   "shop": "ドラゴンスター通販",
+   "method": "online",
+   "start": "2026-12-20T22:00:00+09:00",
+   "end": "2026-12-23T23:59:00+09:00",
+   "note": "ドラスタ会員・WEB抽選・店頭販売のみ・本人確認",
+   "source": "https://nyuka-now.com/archives/2459",
+   "url": "https://dorasuta.membercard.jp/lottery",
+   "addedAt": "2026-12-21T08:53:00+09:00"
+  },
+  {
+   "id": "pk-yellowsubmarine-30th-1220",
+   "game": "pokemon",
+   "product": "30th CELEBRATION BOX",
+   "shop": "イエローサブマリン各店",
+   "method": "store",
+   "start": "2026-12-20T10:00:00+09:00",
+   "end": "2026-12-23T20:00:00+09:00",
+   "note": "店頭ポスターのQRからLivePocketで応募",
+   "source": "https://nyuka-now.com/archives/2459",
+   "url": "https://x.com/YS_INFO/status/2134444709577994655",
+   "addedAt": "2026-12-21T08:53:00+09:00"
+  },
+  {
+   "id": "db-cardbox-matsusaka-sb02",
+   "game": "dragonball",
+   "product": "フュージョンワールド STORY BOOSTER 02",
+   "shop": "カードボックス松阪店（本の王国＆すまいるキング）",
+   "method": "store",
+   "end": "2026-12-21T22:00:00+09:00",
+   "url": "https://x.com/CARD_MATSUSAKA/status/2134092231686709407",
+   "note": "店頭抽選・詳しくは店舗のX",
+   "source": "https://www.cardchusen.com/dragonball",
+   "addedAt": "2026-12-21T08:53:00+09:00"
+  },
+  {
+   "id": "db-kiddyland-fujimi-1221",
+   "game": "dragonball",
+   "product": "フュージョンワールド REACH THE GOD・BRIGHTNESS OF HOPE・スタートデッキex 進化の境地・気の躍動",
+   "shop": "キデイランド ららぽーと富士見店",
+   "method": "online",
+   "end": "2026-12-21T23:59:00+09:00",
+   "url": "https://livepocket.jp/e/3t5wm",
+   "note": "LivePocket・会員・本人確認。BRIGHTNESS OF HOPE は https://livepocket.jp/e/kanx4 、進化の境地は https://livepocket.jp/e/4rny6 、気の躍動は https://livepocket.jp/e/g5yz9",
+   "source": "https://www.cardchusen.com/dragonball",
+   "addedAt": "2026-12-21T08:53:00+09:00"
+  },
+  {
+   "id": "db-ganryu-honatsugi-sb01",
+   "game": "dragonball",
+   "product": "フュージョンワールド STORY BOOSTER 01",
+   "shop": "Ganryu本厚木店",
+   "method": "store",
+   "end": "2026-12-22T20:59:00+09:00",
+   "url": "https://x.com/Ganryu_6805/status/2134091350911992083",
+   "note": "店頭抽選・詳しくは店舗のX",
+   "source": "https://www.cardchusen.com/dragonball",
+   "addedAt": "2026-12-21T08:53:00+09:00"
+  },
+  {
+   "id": "db-aeonkyushu-sb02",
+   "game": "dragonball",
+   "product": "フュージョンワールド STORY BOOSTER 02",
+   "shop": "イオン九州（iAEONアプリ）",
+   "method": "app",
+   "end": "2026-12-27T23:59:00+09:00",
+   "url": "https://iaeon.aeon-kyushu.info/topics/archives/3720",
+   "note": "iAEONアプリで応募",
+   "source": "https://www.cardchusen.com/dragonball",
+   "addedAt": "2026-12-21T08:53:00+09:00"
   }
  ]
 }
