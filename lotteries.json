@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T08:53:00+09:00",
+ "updatedAt": "2026-12-22T08:53:00+09:00",
  "sources": "入荷Now・カード抽選.com・トレカ抽選情報・各ショップ公式",
  "lotteries": [
   {
@@ -227,71 +227,6 @@
    "addedAt": "2026-11-26T08:55:00+09:00"
   },
   {
-   "id": "pk-rakutenbooks-1211",
-   "game": "pokemon",
-   "product": "30th CELEBRATION BOX・カードセット9種・ハドウシーカー・ストームエメラルダ・ニンジャスピナー・ムニキスゼロ・スペシャルデッキセットMEGA",
-   "shop": "楽天ブックス",
-   "method": "online",
-   "start": "2026-12-11T10:00:00+09:00",
-   "end": "2026-12-14T09:59:00+09:00",
-   "note": "楽天会員・1人1回",
-   "source": "https://nyuka-now.com/archives/2459",
-   "url": "https://books.rakuten.co.jp/rb/18595457/",
-   "addedAt": "2026-12-09T08:55:00+09:00"
-  },
-  {
-   "id": "op-famima-op19",
-   "game": "onepiece",
-   "product": "ブースターパック 応答せよ、世界【OP-19】",
-   "shop": "ファミマオンライン",
-   "method": "online",
-   "start": "2026-12-08T10:00:00+09:00",
-   "end": "2026-12-14T23:59:00+09:00",
-   "note": "ファミリーマートのメルマガ会員限定・店舗受取",
-   "source": "https://nyuka-now.com/archives/97393",
-   "url": "https://famima-online.family.co.jp/item?itemCode=100164041979699660",
-   "addedAt": "2026-12-09T08:55:00+09:00"
-  },
-  {
-   "id": "op-pbandai-op16",
-   "game": "onepiece",
-   "product": "ブースターパック 決戦の刻【OP-16】",
-   "shop": "プレミアムバンダイ",
-   "method": "online",
-   "start": "2026-12-08T12:00:00+09:00",
-   "end": "2026-12-14T23:00:00+09:00",
-   "note": "1人1点・オンライン購入",
-   "source": "https://nyuka-now.com/archives/97393",
-   "url": "https://p-bandai.jp/item/item-1000262353/",
-   "addedAt": "2026-12-09T08:55:00+09:00"
-  },
-  {
-   "id": "op-rakutenbooks-1211",
-   "game": "onepiece",
-   "product": "決戦の刻【OP-16】・世界最強の戦士【OP-17】・神の支配【OP-18】・EB-05",
-   "shop": "楽天ブックス",
-   "method": "online",
-   "start": "2026-12-11T10:00:00+09:00",
-   "end": "2026-12-14T09:59:00+09:00",
-   "note": "楽天会員・商品ごとに楽天ブックスの商品ページから応募",
-   "source": "https://nyuka-now.com/archives/97393",
-   "url": "https://books.rakuten.co.jp/",
-   "addedAt": "2026-12-10T08:54:00+09:00"
-  },
-  {
-   "id": "db-rakutenbooks-rtg",
-   "game": "dragonball",
-   "product": "フュージョンワールド REACH THE GOD",
-   "shop": "楽天ブックス",
-   "method": "online",
-   "end": "2026-12-14T09:59:00+09:00",
-   "url": "https://books.rakuten.co.jp/rb/18711863/",
-   "note": "楽天会員・1人1回・FS13+FS14+FB12のセットは https://books.rakuten.co.jp/rb/18717451/ ・受付12/11 10:00〜",
-   "source": "https://www.cardchusen.com/dragonball",
-   "start": "2026-12-11T10:00:00+09:00",
-   "addedAt": "2026-12-10T08:54:00+09:00"
-  },
-  {
    "id": "pk-gangi-terastal",
    "game": "pokemon",
    "product": "テラスタルフェスex",
@@ -328,32 +263,6 @@
    "note": "プレバン会員",
    "source": "https://www.cardchusen.com/dragonball",
    "addedAt": "2026-12-12T08:54:00+09:00"
-  },
-  {
-   "id": "db-kiddyland-fujimi-rtg-1212",
-   "game": "dragonball",
-   "product": "フュージョンワールド REACH THE GOD",
-   "shop": "キデイランド ららぽーと富士見店",
-   "method": "store",
-   "end": "2026-12-14T23:59:00+09:00",
-   "url": "https://livepocket.jp/e/dyv17",
-   "note": "LivePocketで購入券抽選・店頭受取",
-   "source": "https://www.cardchusen.com/dragonball",
-   "start": "2026-12-12T10:00:00+09:00",
-   "addedAt": "2026-12-13T08:55:00+09:00"
-  },
-  {
-   "id": "db-kiddyland-fujimi-boh-1212",
-   "game": "dragonball",
-   "product": "フュージョンワールド BRIGHTNESS OF HOPE・スタートデッキex 気の躍動・進化の境地",
-   "shop": "キデイランド ららぽーと富士見店",
-   "method": "store",
-   "end": "2026-12-14T23:59:00+09:00",
-   "url": "https://livepocket.jp/e/y0wka",
-   "note": "LivePocketで購入券抽選・店頭受取・スタートデッキex「進化の境地」は https://livepocket.jp/e/utt0b 、「気の躍動」は https://livepocket.jp/e/q2spf",
-   "source": "https://www.cardchusen.com/dragonball",
-   "start": "2026-12-12T10:00:00+09:00",
-   "addedAt": "2026-12-13T08:55:00+09:00"
   },
   {
    "id": "pk-dorasuta-30th-1214",
@@ -735,6 +644,56 @@
    "note": "iAEONアプリで応募",
    "source": "https://www.cardchusen.com/dragonball",
    "addedAt": "2026-12-21T08:53:00+09:00"
+  },
+  {
+   "id": "pk-biccamera-kagoshima-1222",
+   "game": "pokemon",
+   "product": "30th CELEBRATION カードセット 9種セット",
+   "shop": "ビックカメラ 鹿児島中央駅店",
+   "method": "store",
+   "start": "2026-12-22T10:00:00+09:00",
+   "end": "2026-12-24T19:00:00+09:00",
+   "note": "店頭抽選・応募方法は店頭の案内",
+   "source": "https://nyuka-now.com/archives/2459",
+   "addedAt": "2026-12-22T08:53:00+09:00"
+  },
+  {
+   "id": "op-dorasuta-op1718-1220",
+   "game": "onepiece",
+   "product": "世界最強の戦士【OP-17】・神の支配【OP-18】",
+   "shop": "ドラゴンスター通販",
+   "method": "online",
+   "start": "2026-12-20T22:00:00+09:00",
+   "end": "2026-12-22T23:59:00+09:00",
+   "note": "ドラスタ会員・WEB抽選・当選後はオンライン販売",
+   "source": "https://nyuka-now.com/archives/97393",
+   "url": "https://dorasuta.membercard.jp/lottery",
+   "addedAt": "2026-12-22T08:53:00+09:00"
+  },
+  {
+   "id": "op-aeonstyle-eb06",
+   "game": "onepiece",
+   "product": "エクストラブースター EAST BLUE【EB-06】",
+   "shop": "イオンスタイルオンライン",
+   "method": "online",
+   "start": "2026-12-22T11:00:00+09:00",
+   "end": "2026-12-23T23:59:00+09:00",
+   "note": "会員限定・本人名義のイオンカード払いのみ・1世帯1回",
+   "source": "https://nyuka-now.com/archives/97393",
+   "url": "https://aeonretail.com/Page/k-lottery_oneitem.aspx",
+   "addedAt": "2026-12-22T08:53:00+09:00"
+  },
+  {
+   "id": "db-torecachampion-osu-sb01-1227",
+   "game": "dragonball",
+   "product": "フュージョンワールド STORY BOOSTER 01",
+   "shop": "トレカチャンピオン大須店",
+   "method": "store",
+   "end": "2026-12-27T21:00:00+09:00",
+   "url": "https://x.com/Champion_osu/status/2134909756766933127",
+   "note": "会員・本人確認あり",
+   "source": "https://www.cardchusen.com/dragonball",
+   "addedAt": "2026-12-22T08:53:00+09:00"
   }
  ]
 }
