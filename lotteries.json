@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T08:53:00+09:00",
+ "updatedAt": "2026-12-24T08:54:00+09:00",
  "sources": "入荷Now・カード抽選.com・トレカ抽選情報・各ショップ公式",
  "lotteries": [
   {
@@ -227,19 +227,6 @@
    "addedAt": "2026-11-26T08:55:00+09:00"
   },
   {
-   "id": "pk-gangi-terastal",
-   "game": "pokemon",
-   "product": "テラスタルフェスex",
-   "shop": "ガンギHOBBYSHOP",
-   "method": "online",
-   "start": "2026-12-10T13:30:00+09:00",
-   "end": "2026-12-16T23:59:00+09:00",
-   "note": "会員限定エントリーフォーム",
-   "source": "https://nyuka-now.com/archives/2459",
-   "url": "https://www.gangi.co.jp/blog/drawsale-729",
-   "addedAt": "2026-12-11T08:54:00+09:00"
-  },
-  {
    "id": "db-pbandai-rtg",
    "game": "dragonball",
    "product": "フュージョンワールド REACH THE GOD",
@@ -252,32 +239,6 @@
    "addedAt": "2026-12-12T08:54:00+09:00"
   },
   {
-   "id": "pk-dorasuta-30th-1214",
-   "game": "pokemon",
-   "product": "30th CELEBRATION BOX",
-   "shop": "ドラゴンスター通販",
-   "method": "online",
-   "start": "2026-12-14T22:00:00+09:00",
-   "end": "2026-12-16T23:59:00+09:00",
-   "note": "ドラスタ会員・WEB抽選",
-   "source": "https://nyuka-now.com/archives/2459",
-   "url": "https://dorasuta.membercard.jp/lottery",
-   "addedAt": "2026-12-15T08:53:00+09:00"
-  },
-  {
-   "id": "pk-aeonstyle-1215",
-   "game": "pokemon",
-   "product": "30th CELEBRATION BOX・スペシャルデッキセットMEGA（メガオーダイル・メガカイリュー・メガゲンガー）",
-   "shop": "イオンスタイルオンライン",
-   "method": "online",
-   "start": "2026-12-15T11:00:00+09:00",
-   "end": "2026-12-16T23:59:00+09:00",
-   "note": "WEB抽選",
-   "source": "https://nyuka-now.com/archives/2459",
-   "url": "https://aeonretail.com/Page/k-lottery_cardgame.aspx",
-   "addedAt": "2026-12-15T08:53:00+09:00"
-  },
-  {
    "id": "op-pbandai-eb05",
    "game": "onepiece",
    "product": "エクストラブースター Heroines Edition vol.2【EB-05】（2次発送分）",
@@ -288,19 +249,6 @@
    "note": "プレバン会員",
    "source": "https://nyuka-now.com/archives/97393",
    "url": "https://p-bandai.jp/item/item-1000262943/",
-   "addedAt": "2026-12-15T08:53:00+09:00"
-  },
-  {
-   "id": "op-aeonstyle-op18",
-   "game": "onepiece",
-   "product": "ブースターパック 神の支配【OP-18】",
-   "shop": "イオンスタイルオンライン",
-   "method": "online",
-   "start": "2026-12-15T11:00:00+09:00",
-   "end": "2026-12-16T23:59:00+09:00",
-   "note": "WEB抽選",
-   "source": "https://nyuka-now.com/archives/97393",
-   "url": "https://aeonretail.com/Page/k-lottery_cardgame.aspx",
    "addedAt": "2026-12-15T08:53:00+09:00"
   },
   {
@@ -329,19 +277,6 @@
    "addedAt": "2026-12-16T08:53:00+09:00"
   },
   {
-   "id": "op-yamada-eb06",
-   "game": "onepiece",
-   "product": "エクストラブースター EAST BLUE【EB-06】",
-   "shop": "ヤマダデンキ",
-   "method": "app",
-   "start": "2026-12-14T23:00:00+09:00",
-   "end": "2026-12-16T23:59:00+09:00",
-   "note": "ヤマダデジタル会員アプリから応募",
-   "source": "https://nyuka-now.com/archives/97393",
-   "url": "https://www.yamada-denki.jp/service/pointservice/digital-kaiin.html",
-   "addedAt": "2026-12-16T08:53:00+09:00"
-  },
-  {
    "id": "op-pbandai-eb06",
    "game": "onepiece",
    "product": "エクストラブースター EAST BLUE【EB-06】",
@@ -352,18 +287,6 @@
    "note": "プレバン会員",
    "source": "https://nyuka-now.com/archives/97393",
    "url": "https://p-bandai.jp/item/item-1000262950/",
-   "addedAt": "2026-12-16T08:53:00+09:00"
-  },
-  {
-   "id": "db-rirai-fukushima-rtg-1216",
-   "game": "dragonball",
-   "product": "フュージョンワールド REACH THE GOD",
-   "shop": "カードゲームショップ りらい（福島）",
-   "method": "online",
-   "end": "2026-12-16T23:59:00+09:00",
-   "url": "https://x.com/LitaikaiR/status/2132675547339935954",
-   "note": "X抽選",
-   "source": "https://www.cardchusen.com/dragonball",
    "addedAt": "2026-12-16T08:53:00+09:00"
   },
   {
@@ -705,6 +628,57 @@
    "note": "会員・本人確認あり",
    "source": "https://www.cardchusen.com/dragonball",
    "addedAt": "2026-12-23T08:53:00+09:00"
+  },
+  {
+   "id": "pk-fullcomp-30th-1223",
+   "game": "pokemon",
+   "product": "30th CELEBRATION BOX（再販）",
+   "shop": "フルコンプ（一部店舗）",
+   "method": "online",
+   "start": "2026-12-23T17:29:00+09:00",
+   "end": "2027-01-03T11:59:00+09:00",
+   "note": "LivePocket・プレイヤーズクラブID必要・1人1店舗まで・受け取り時にマイナンバーカードで本人確認",
+   "source": "https://nyuka-now.com/archives/2459",
+   "url": "https://livepocket.jp/e/h_s-u",
+   "addedAt": "2026-12-24T08:54:00+09:00"
+  },
+  {
+   "id": "pk-dmm-myca-30th-1223",
+   "game": "pokemon",
+   "product": "30th CELEBRATION BOX",
+   "shop": "DMMマイカ",
+   "method": "online",
+   "start": "2026-12-23T17:00:00+09:00",
+   "end": "2026-12-29T23:59:00+09:00",
+   "note": "WEB抽選・本人確認（eKYC）済みの会員向け・12/30以降に結果",
+   "source": "https://nyuka-now.com/archives/2459",
+   "url": "https://myca.dmm.com/campaign/30th-celebration-box-ekyc",
+   "addedAt": "2026-12-24T08:54:00+09:00"
+  },
+  {
+   "id": "pk-aeonstyle-stormemerald-1224",
+   "game": "pokemon",
+   "product": "拡張パック ストームエメラルダ 60パックセット",
+   "shop": "イオンスタイルオンライン",
+   "method": "online",
+   "start": "2026-12-24T11:00:00+09:00",
+   "end": "2026-12-25T23:59:00+09:00",
+   "note": "WEB抽選・会員限定・本人名義のイオンカード払い・1世帯1点",
+   "source": "https://nyuka-now.com/archives/2459",
+   "url": "https://aeonretail.com/Page/k-lottery_oneitem_02.aspx",
+   "addedAt": "2026-12-24T08:54:00+09:00"
+  },
+  {
+   "id": "db-tsutaya-yame-sb02",
+   "game": "dragonball",
+   "product": "フュージョンワールド STORY BOOSTER 02",
+   "shop": "TSUTAYA 積文館書店八女店",
+   "method": "store",
+   "end": "2026-12-27T20:00:00+09:00",
+   "url": "https://x.com/yame_TCG/status/2135526441077055821",
+   "note": "店頭抽選・会員・本人確認",
+   "source": "https://www.cardchusen.com/dragonball",
+   "addedAt": "2026-12-24T08:54:00+09:00"
   }
  ]
 }
