@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T08:54:00+09:00",
+ "updatedAt": "2026-12-25T08:53:00+09:00",
  "sources": "入荷Now・カード抽選.com・トレカ抽選情報・各ショップ公式",
  "lotteries": [
   {
@@ -227,18 +227,6 @@
    "addedAt": "2026-11-26T08:55:00+09:00"
   },
   {
-   "id": "db-pbandai-rtg",
-   "game": "dragonball",
-   "product": "フュージョンワールド REACH THE GOD",
-   "shop": "プレミアムバンダイ",
-   "method": "online",
-   "end": "2026-12-17T23:00:00+09:00",
-   "url": "https://p-bandai.jp/item/item-1000262775/",
-   "note": "プレバン会員",
-   "source": "https://www.cardchusen.com/dragonball",
-   "addedAt": "2026-12-12T08:54:00+09:00"
-  },
-  {
    "id": "op-pbandai-eb05",
    "game": "onepiece",
    "product": "エクストラブースター Heroines Edition vol.2【EB-05】（2次発送分）",
@@ -262,19 +250,6 @@
    "note": "会員・本人確認あり",
    "source": "https://www.cardchusen.com/dragonball",
    "addedAt": "2026-12-15T08:53:00+09:00"
-  },
-  {
-   "id": "pk-hobbysta-30th-1215",
-   "game": "pokemon",
-   "product": "30th CELEBRATION BOX",
-   "shop": "ホビーステーション",
-   "method": "online",
-   "start": "2026-12-15T12:00:00+09:00",
-   "end": "2026-12-17T23:59:00+09:00",
-   "note": "LivePocketで応募",
-   "source": "https://nyuka-now.com/archives/2459",
-   "url": "https://livepocket.jp/e/4b2ri",
-   "addedAt": "2026-12-16T08:53:00+09:00"
   },
   {
    "id": "op-pbandai-eb06",
@@ -679,6 +654,56 @@
    "note": "店頭抽選・会員・本人確認",
    "source": "https://www.cardchusen.com/dragonball",
    "addedAt": "2026-12-24T08:54:00+09:00"
+  },
+  {
+   "id": "pk-gangi-lostabyss-1224",
+   "game": "pokemon",
+   "product": "拡張パック ロストアビス 30パックBOX",
+   "shop": "ガンギHOBBYSHOP",
+   "method": "online",
+   "start": "2026-12-24T11:05:00+09:00",
+   "end": "2027-01-05T23:59:00+09:00",
+   "note": "WEB抽選・会員登録＋公式Xフォローとリポストが条件・1人1BOX",
+   "source": "https://nyuka-now.com/archives/2459",
+   "url": "https://www.gangi.co.jp/blog/drawsale-736",
+   "addedAt": "2026-12-25T08:53:00+09:00"
+  },
+  {
+   "id": "op-mugiwara-eb05op17-1225",
+   "game": "onepiece",
+   "product": "EB-05 Heroines Edition vol.2・OP-17 世界最強の戦士（再販）",
+   "shop": "麦わらストア（各店）",
+   "method": "online",
+   "start": "2026-12-25T00:00:00+09:00",
+   "end": "2026-12-27T23:59:00+09:00",
+   "note": "LivePocketで店舗ごとに応募・店頭で購入（1/4〜1/11）",
+   "source": "https://nyuka-now.com/archives/97393",
+   "url": "https://livepocket.jp/p/4jfm4",
+   "addedAt": "2026-12-25T08:53:00+09:00"
+  },
+  {
+   "id": "db-dorasuta-sb02-1225",
+   "game": "dragonball",
+   "product": "フュージョンワールド STORY BOOSTER 02",
+   "shop": "ドラゴンスター通販",
+   "method": "online",
+   "end": "2026-12-25T23:59:00+09:00",
+   "url": "https://dorasuta.membercard.jp/lottery-entry?ekey=SGdWUTB0dUNYSlpoZEJSMk14bEpKZz09",
+   "note": "会員限定のWeb抽選",
+   "source": "https://www.cardchusen.com/dragonball",
+   "addedAt": "2026-12-25T08:53:00+09:00"
+  },
+  {
+   "id": "db-seagull-ishinomaki-1227",
+   "game": "dragonball",
+   "product": "フュージョンワールド STORY BOOSTER 01・CROSS FORCE・DUAL EVOLUTION",
+   "shop": "シーガル石巻店",
+   "method": "online",
+   "end": "2026-12-27T20:00:00+09:00",
+   "url": "https://x.com/isinomaki_gull/status/2135653413811806478",
+   "note": "Web抽選・会員・本人確認",
+   "source": "https://www.cardchusen.com/dragonball",
+   "addedAt": "2026-12-25T08:53:00+09:00"
   }
  ]
 }
