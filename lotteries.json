@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T08:53:00+09:00",
+ "updatedAt": "2026-12-26T08:54:00+09:00",
  "sources": "入荷Now・カード抽選.com・トレカ抽選情報・各ショップ公式",
  "lotteries": [
   {
@@ -263,32 +263,6 @@
    "source": "https://nyuka-now.com/archives/97393",
    "url": "https://p-bandai.jp/item/item-1000262950/",
    "addedAt": "2026-12-16T08:53:00+09:00"
-  },
-  {
-   "id": "op-dorasuta-op18",
-   "game": "onepiece",
-   "product": "ブースターパック 神の支配【OP-18】",
-   "shop": "ドラゴンスター通販",
-   "method": "online",
-   "start": "2026-12-15T22:00:00+09:00",
-   "end": "2026-12-18T23:59:00+09:00",
-   "note": "ドラスタ会員・WEB抽選（当選後は店頭販売）",
-   "source": "https://nyuka-now.com/archives/97393",
-   "url": "https://dorasuta.membercard.jp/lottery",
-   "addedAt": "2026-12-17T08:53:00+09:00"
-  },
-  {
-   "id": "op-dorasuta-op17",
-   "game": "onepiece",
-   "product": "ブースターパック 世界最強の戦士【OP-17】",
-   "shop": "ドラゴンスター通販",
-   "method": "online",
-   "start": "2026-12-15T22:00:00+09:00",
-   "end": "2026-12-18T23:59:00+09:00",
-   "note": "ドラスタ会員・WEB抽選（当選後は店頭販売）",
-   "source": "https://nyuka-now.com/archives/97393",
-   "url": "https://dorasuta.membercard.jp/lottery",
-   "addedAt": "2026-12-17T08:53:00+09:00"
   },
   {
    "id": "pk-gangi-kokuen",
@@ -704,6 +678,43 @@
    "note": "Web抽選・会員・本人確認",
    "source": "https://www.cardchusen.com/dragonball",
    "addedAt": "2026-12-25T08:53:00+09:00"
+  },
+  {
+   "id": "op-gangi-op01-1225",
+   "game": "onepiece",
+   "product": "ROMANCE DAWN【OP-01】 24パック入りBOX",
+   "shop": "ガンギHOBBYSHOP",
+   "method": "online",
+   "start": "2026-12-25T10:15:00+09:00",
+   "end": "2027-01-06T23:59:00+09:00",
+   "note": "WEB抽選・会員登録＋公式Xフォローとリポストが条件",
+   "source": "https://nyuka-now.com/archives/97393",
+   "url": "https://www.gangi.co.jp/blog/drawsale-737",
+   "addedAt": "2026-12-26T08:54:00+09:00"
+  },
+  {
+   "id": "pk-itoyokado-hadou-1225",
+   "game": "pokemon",
+   "product": "ハドウシーカー・ストームエメラルダ（再販・最大30パック）",
+   "shop": "イトーヨーカドー・アリオ（一部店舗）",
+   "method": "store",
+   "start": "2026-12-25T10:00:00+09:00",
+   "end": "2026-12-27T23:59:00+09:00",
+   "note": "店頭のQRコードからLivePocketで応募・顔写真付き本人確認書類が必要・購入は1/15〜1/17",
+   "source": "https://nyuka-now.com/archives/2459",
+   "addedAt": "2026-12-26T08:54:00+09:00"
+  },
+  {
+   "id": "db-tsutaya-minakuchi-sb02",
+   "game": "dragonball",
+   "product": "フュージョンワールド STORY BOOSTER 02",
+   "shop": "TSUTAYA BOOKSTORE 水口",
+   "method": "store",
+   "end": "2026-12-27T21:00:00+09:00",
+   "url": "https://x.com/tbsminakuchi/status/2136250570185007337",
+   "note": "店頭抽選・会員",
+   "source": "https://www.cardchusen.com/dragonball",
+   "addedAt": "2026-12-26T08:54:00+09:00"
   }
  ]
 }
