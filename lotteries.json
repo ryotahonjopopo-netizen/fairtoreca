@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T08:54:00+09:00",
+ "updatedAt": "2026-12-27T08:55:00+09:00",
  "sources": "入荷Now・カード抽選.com・トレカ抽選情報・各ショップ公式",
  "lotteries": [
   {
@@ -715,6 +715,55 @@
    "note": "店頭抽選・会員",
    "source": "https://www.cardchusen.com/dragonball",
    "addedAt": "2026-12-26T08:54:00+09:00"
+  },
+  {
+   "id": "pk-kiddyland-fujimi-30th-1226",
+   "game": "pokemon",
+   "product": "30th CELEBRATION BOX",
+   "shop": "キデイランド ららぽーと富士見店",
+   "method": "online",
+   "start": "2026-12-26T10:00:00+09:00",
+   "end": "2026-12-28T23:59:00+09:00",
+   "note": "LivePocketで応募・当選者は店頭で購入（1/1〜1/4）・本人確認書類が必要",
+   "source": "https://nyuka-now.com/archives/2459",
+   "url": "https://livepocket.jp/e/dh-gf",
+   "addedAt": "2026-12-27T08:55:00+09:00"
+  },
+  {
+   "id": "pk-biccamera-akiba-30th-1227",
+   "game": "pokemon",
+   "product": "30th CELEBRATION BOX",
+   "shop": "ビックカメラ AKIBA",
+   "method": "store",
+   "start": "2026-12-27T13:00:00+09:00",
+   "end": "2026-12-28T19:00:00+09:00",
+   "note": "7Fおもちゃ売場レジで受付（各日13〜19時）・ビックカメラSuicaカード会員・マイナンバーカードで本人確認・12/29 13時発表",
+   "source": "https://nyuka-now.com/archives/2459",
+   "addedAt": "2026-12-27T08:55:00+09:00"
+  },
+  {
+   "id": "pk-biccamera-shinjuku-30th-1227",
+   "game": "pokemon",
+   "product": "30th CELEBRATION BOX",
+   "shop": "ビックカメラ 新宿東口店",
+   "method": "store",
+   "start": "2026-12-27T13:00:00+09:00",
+   "end": "2026-12-28T20:00:00+09:00",
+   "note": "6Fおもちゃ売場レジで受付・ビックカメラSuicaカード会員で購入履歴あり・マイナンバーカードで本人確認・12/29 11時発表",
+   "source": "https://nyuka-now.com/archives/2459",
+   "addedAt": "2026-12-27T08:55:00+09:00"
+  },
+  {
+   "id": "op-biccamera-shinjuku-op13-1227",
+   "game": "onepiece",
+   "product": "受け継がれる意志【OP-13】",
+   "shop": "ビックカメラ 新宿東口店",
+   "method": "store",
+   "start": "2026-12-27T13:00:00+09:00",
+   "end": "2026-12-28T20:00:00+09:00",
+   "note": "6Fおもちゃ売場レジで受付・ビックカメラSuicaカード会員で購入履歴あり・マイナンバーカードで本人確認・12/29 11時発表",
+   "source": "https://nyuka-now.com/archives/2459",
+   "addedAt": "2026-12-27T08:55:00+09:00"
   }
  ]
 }
