@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T08:55:00+09:00",
+ "updatedAt": "2026-12-28T08:55:00+09:00",
  "sources": "入荷Now・カード抽選.com・トレカ抽選情報・各ショップ公式",
  "lotteries": [
   {
@@ -214,44 +214,6 @@
    "addedAt": "2026-11-19T08:53:00+09:00"
   },
   {
-   "id": "pk-edion-fukubukuro",
-   "game": "pokemon",
-   "product": "ポケモンカード福袋 スペシャルセット1・2",
-   "shop": "エディオンネットショップ",
-   "method": "online",
-   "start": "2026-11-25T10:00:00+09:00",
-   "end": "2026-12-20T23:59:00+09:00",
-   "note": "会員・購入履歴条件あり・SMS認証",
-   "source": "https://nyuka-now.com/archives/2459",
-   "url": "https://edion-cp.com/edionnet01031",
-   "addedAt": "2026-11-26T08:55:00+09:00"
-  },
-  {
-   "id": "op-pbandai-eb05",
-   "game": "onepiece",
-   "product": "エクストラブースター Heroines Edition vol.2【EB-05】（2次発送分）",
-   "shop": "プレミアムバンダイ",
-   "method": "online",
-   "start": "2026-12-14T12:00:00+09:00",
-   "end": "2026-12-20T23:00:00+09:00",
-   "note": "プレバン会員",
-   "source": "https://nyuka-now.com/archives/97393",
-   "url": "https://p-bandai.jp/item/item-1000262943/",
-   "addedAt": "2026-12-15T08:53:00+09:00"
-  },
-  {
-   "id": "db-torecachampion-osu-rtg-1220",
-   "game": "dragonball",
-   "product": "フュージョンワールド REACH THE GOD",
-   "shop": "トレカチャンピオン大須店",
-   "method": "store",
-   "end": "2026-12-20T21:00:00+09:00",
-   "url": "https://x.com/Champion_osu/status/2132234119975202820",
-   "note": "会員・本人確認あり",
-   "source": "https://www.cardchusen.com/dragonball",
-   "addedAt": "2026-12-15T08:53:00+09:00"
-  },
-  {
    "id": "op-pbandai-eb06",
    "game": "onepiece",
    "product": "エクストラブースター EAST BLUE【EB-06】",
@@ -278,19 +240,6 @@
    "addedAt": "2026-12-18T08:53:00+09:00"
   },
   {
-   "id": "pk-otakarasouko-30th-1217",
-   "game": "pokemon",
-   "product": "30th CELEBRATION BOX",
-   "shop": "お宝創庫グループ（一部店舗）",
-   "method": "app",
-   "start": "2026-12-17T12:00:00+09:00",
-   "end": "2026-12-20T23:45:00+09:00",
-   "note": "アプリ抽選・お宝創庫/おじゃま館/メディオ！/プレイズの一部店舗",
-   "source": "https://nyuka-now.com/archives/2459",
-   "url": "https://www.otakarasouko.com/information/114300327/",
-   "addedAt": "2026-12-18T08:53:00+09:00"
-  },
-  {
    "id": "db-kabos-geo-mikuni",
    "game": "dragonball",
    "product": "フュージョンワールド REACH THE GOD・BRIGHTNESS OF HOPE・CROSS FORCE・STORY BOOSTER 01",
@@ -301,70 +250,6 @@
    "note": "本人確認あり・Web抽選",
    "source": "https://www.cardchusen.com/dragonball",
    "addedAt": "2026-12-18T08:53:00+09:00"
-  },
-  {
-   "id": "pk-yamashiroya-hadou",
-   "game": "pokemon",
-   "product": "ハドウシーカー",
-   "shop": "ヤマシロヤ オンラインショップ",
-   "method": "online",
-   "start": "2026-12-18T22:00:00+09:00",
-   "end": "2026-12-20T22:00:00+09:00",
-   "note": "Googleフォーム・オンラインショップ会員番号が必要・1世帯1回",
-   "source": "https://nyuka-now.com/archives/2459",
-   "url": "https://docs.google.com/forms/d/e/1FAIpQLSc5bkjpEUuMUVV03mqMS9jRtgCO2gnkCoYHKhdpt1LKqEXWqg/viewform",
-   "addedAt": "2026-12-19T08:54:00+09:00"
-  },
-  {
-   "id": "pk-itoyokado-30th",
-   "game": "pokemon",
-   "product": "30th CELEBRATION BOX",
-   "shop": "イトーヨーカドー・アリオ（一部店舗）",
-   "method": "store",
-   "start": "2026-12-18T10:00:00+09:00",
-   "end": "2026-12-20T23:59:00+09:00",
-   "note": "店頭のQRコードからLivePocketで応募・購入時に本人確認",
-   "source": "https://nyuka-now.com/archives/2459",
-   "addedAt": "2026-12-19T08:54:00+09:00"
-  },
-  {
-   "id": "pk-fullcomp-30th",
-   "game": "pokemon",
-   "product": "30th CELEBRATION BOX",
-   "shop": "フルコンプ（一部店舗）",
-   "method": "online",
-   "start": "2026-12-18T13:28:00+09:00",
-   "end": "2026-12-20T23:59:00+09:00",
-   "note": "LivePocket・当選店舗で受け取り",
-   "source": "https://nyuka-now.com/archives/2459",
-   "url": "https://livepocket.jp/e/leuru",
-   "addedAt": "2026-12-19T08:54:00+09:00"
-  },
-  {
-   "id": "pk-hobbysta-hadou-1218",
-   "game": "pokemon",
-   "product": "ハドウシーカー",
-   "shop": "ホビーステーション",
-   "method": "online",
-   "start": "2026-12-18T12:00:00+09:00",
-   "end": "2026-12-20T23:59:00+09:00",
-   "note": "LivePocket・マイナンバーカードで本人確認・1店舗のみ・受け取りは店頭",
-   "source": "https://nyuka-now.com/archives/2459",
-   "url": "https://livepocket.jp/e/xelyi",
-   "addedAt": "2026-12-19T08:54:00+09:00"
-  },
-  {
-   "id": "pk-pokelounge-shibuya-30th-1218",
-   "game": "pokemon",
-   "product": "30th CELEBRATION BOX",
-   "shop": "ポケモンカードラウンジ渋谷店",
-   "method": "online",
-   "start": "2026-12-18T10:00:00+09:00",
-   "end": "2026-12-20T23:59:00+09:00",
-   "note": "CLOUD PASSで応募・受け取り時に本人確認",
-   "source": "https://nyuka-now.com/archives/2459",
-   "url": "https://cloud-pass.jp/pr/7d2368001cf6752cf8f21a441fbba013534eb7b1cb67dbabeccf35bc14f63b5a",
-   "addedAt": "2026-12-19T08:54:00+09:00"
   },
   {
    "id": "pk-ganryu-akiba-1219",
@@ -390,32 +275,6 @@
    "source": "https://nyuka-now.com/archives/97393",
    "url": "https://parks2.bandainamco-am.co.jp/category/ECCL00000062/",
    "addedAt": "2026-12-19T08:54:00+09:00"
-  },
-  {
-   "id": "op-otakarasouko-1217",
-   "game": "onepiece",
-   "product": "決戦の刻【OP-16】・神の支配【OP-18】",
-   "shop": "お宝創庫グループ（一部店舗）",
-   "method": "app",
-   "start": "2026-12-17T12:00:00+09:00",
-   "end": "2026-12-20T23:45:00+09:00",
-   "note": "SMS認証済みアプリ会員・1年以内の売買履歴が必要",
-   "source": "https://nyuka-now.com/archives/97393",
-   "url": "https://www.otakarasouko.com/information/114293531/",
-   "addedAt": "2026-12-19T08:54:00+09:00"
-  },
-  {
-   "id": "pk-pao-30th-1219",
-   "game": "pokemon",
-   "product": "30th CELEBRATION BOX",
-   "shop": "竜星のPAO 各店",
-   "method": "online",
-   "start": "2026-12-19T12:00:00+09:00",
-   "end": "2026-12-20T23:59:00+09:00",
-   "note": "LivePocket・1店舗のみ・当選後は店頭で購入",
-   "source": "https://nyuka-now.com/archives/2459",
-   "url": "https://livepocket.jp/e/zbxfr",
-   "addedAt": "2026-12-20T08:54:00+09:00"
   },
   {
    "id": "pk-dorasuta-30th-1220",
@@ -764,6 +623,18 @@
    "note": "6Fおもちゃ売場レジで受付・ビックカメラSuicaカード会員で購入履歴あり・マイナンバーカードで本人確認・12/29 11時発表",
    "source": "https://nyuka-now.com/archives/2459",
    "addedAt": "2026-12-27T08:55:00+09:00"
+  },
+  {
+   "id": "pk-wondergoo-30th-1227",
+   "game": "pokemon",
+   "product": "30th CELEBRATION BOX（再販）",
+   "shop": "WonderGOO・新星堂・Ganryu（各店）",
+   "method": "store",
+   "start": "2026-12-27T10:00:00+09:00",
+   "end": "2026-12-29T20:59:00+09:00",
+   "note": "店頭のQRコードから応募（一部店舗を除く）・1人1口1BOX・当選者のみ12/30 12時からメール・受け取りは1/1〜1/3",
+   "source": "https://nyuka-now.com/archives/2459",
+   "addedAt": "2026-12-28T08:55:00+09:00"
   }
  ]
 }
