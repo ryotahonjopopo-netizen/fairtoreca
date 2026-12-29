@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T08:53:00+09:00",
+ "updatedAt": "2026-12-30T08:53:00+09:00",
  "sources": "入荷Now・カード抽選.com・トレカ抽選情報・各ショップ公式",
  "lotteries": [
   {
@@ -227,31 +227,6 @@
    "addedAt": "2026-12-18T08:53:00+09:00"
   },
   {
-   "id": "pk-ganryu-akiba-1219",
-   "game": "pokemon",
-   "product": "メガシンフォニア・メガブレイブ・MEGAドリームex・30th CELEBRATION",
-   "shop": "Ganryu秋葉原店",
-   "method": "store",
-   "start": "2026-12-19T10:00:00+09:00",
-   "end": "2026-12-22T20:59:00+09:00",
-   "note": "店頭抽選・詳しくは店内の案内",
-   "source": "https://nyuka-now.com/archives/2459",
-   "addedAt": "2026-12-19T08:54:00+09:00"
-  },
-  {
-   "id": "op-officialshop-dexta-op18",
-   "game": "onepiece",
-   "product": "ブースターパック 神の支配【OP-18】",
-   "shop": "ONE PIECEカードゲーム公式ショップ・デクスタ各店",
-   "method": "online",
-   "start": "2026-12-18T10:00:00+09:00",
-   "end": "2026-12-22T23:59:00+09:00",
-   "note": "ナムコパークスでWeb抽選・店頭販売",
-   "source": "https://nyuka-now.com/archives/97393",
-   "url": "https://parks2.bandainamco-am.co.jp/category/ECCL00000062/",
-   "addedAt": "2026-12-19T08:54:00+09:00"
-  },
-  {
    "id": "pk-dorasuta-30th-1220",
    "game": "pokemon",
    "product": "30th CELEBRATION BOX",
@@ -278,18 +253,6 @@
    "addedAt": "2026-12-21T08:53:00+09:00"
   },
   {
-   "id": "db-ganryu-honatsugi-sb01",
-   "game": "dragonball",
-   "product": "フュージョンワールド STORY BOOSTER 01",
-   "shop": "Ganryu本厚木店",
-   "method": "store",
-   "end": "2026-12-22T20:59:00+09:00",
-   "url": "https://x.com/Ganryu_6805/status/2134091350911992083",
-   "note": "店頭抽選・詳しくは店舗のX",
-   "source": "https://www.cardchusen.com/dragonball",
-   "addedAt": "2026-12-21T08:53:00+09:00"
-  },
-  {
    "id": "db-aeonkyushu-sb02",
    "game": "dragonball",
    "product": "フュージョンワールド STORY BOOSTER 02",
@@ -311,19 +274,6 @@
    "end": "2026-12-24T19:00:00+09:00",
    "note": "店頭抽選・応募方法は店頭の案内",
    "source": "https://nyuka-now.com/archives/2459",
-   "addedAt": "2026-12-22T08:53:00+09:00"
-  },
-  {
-   "id": "op-dorasuta-op1718-1220",
-   "game": "onepiece",
-   "product": "世界最強の戦士【OP-17】・神の支配【OP-18】",
-   "shop": "ドラゴンスター通販",
-   "method": "online",
-   "start": "2026-12-20T22:00:00+09:00",
-   "end": "2026-12-22T23:59:00+09:00",
-   "note": "ドラスタ会員・WEB抽選・当選後はオンライン販売",
-   "source": "https://nyuka-now.com/archives/97393",
-   "url": "https://dorasuta.membercard.jp/lottery",
    "addedAt": "2026-12-22T08:53:00+09:00"
   },
   {
@@ -586,6 +536,18 @@
    "note": "店頭のQRコードから応募（一部店舗を除く）・1人1口1BOX・当選者のみ12/30 12時からメール・受け取りは1/1〜1/3",
    "source": "https://nyuka-now.com/archives/2459",
    "addedAt": "2026-12-28T08:55:00+09:00"
+  },
+  {
+   "id": "db-jumpshop-sb02",
+   "game": "dragonball",
+   "product": "フュージョンワールド STORY BOOSTER 02",
+   "shop": "JUMP SHOP（各店）",
+   "method": "online",
+   "end": "2027-01-02T23:59:00+09:00",
+   "url": "https://livepocket.jp/p/k-xl2",
+   "note": "LivePocketで応募・会員・本人確認",
+   "source": "https://www.cardchusen.com/dragonball",
+   "addedAt": "2026-12-30T08:53:00+09:00"
   }
  ]
 }
