@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T08:54:00+09:00",
+ "updatedAt": "2027-01-01T08:54:00+09:00",
  "sources": "入荷Now・カード抽選.com・トレカ抽選情報・各ショップ公式",
  "lotteries": [
   {
@@ -224,18 +224,6 @@
    "note": "iAEONアプリで応募",
    "source": "https://www.cardchusen.com/dragonball",
    "addedAt": "2026-12-21T08:53:00+09:00"
-  },
-  {
-   "id": "pk-biccamera-kagoshima-1222",
-   "game": "pokemon",
-   "product": "30th CELEBRATION カードセット 9種セット",
-   "shop": "ビックカメラ 鹿児島中央駅店",
-   "method": "store",
-   "start": "2026-12-22T10:00:00+09:00",
-   "end": "2026-12-24T19:00:00+09:00",
-   "note": "店頭抽選・応募方法は店頭の案内",
-   "source": "https://nyuka-now.com/archives/2459",
-   "addedAt": "2026-12-22T08:53:00+09:00"
   },
   {
    "id": "db-torecachampion-osu-sb01-1227",
@@ -544,6 +532,19 @@
    "note": "Web抽選・会員",
    "source": "https://www.cardchusen.com/dragonball",
    "addedAt": "2026-12-31T08:54:00+09:00"
+  },
+  {
+   "id": "op-mugiwara-kumamoto-pcc-1231",
+   "game": "onepiece",
+   "product": "プレミアムカードコレクション -熊本県スペシャル-（再入荷）",
+   "shop": "麦わらストア 熊本店",
+   "method": "online",
+   "start": "2026-12-31T00:00:00+09:00",
+   "end": "2027-01-04T23:59:00+09:00",
+   "note": "LivePocketで応募・1人1セット・購入は熊本店で1/11〜1/17（本人確認あり）",
+   "source": "https://nyuka-now.com/archives/97393",
+   "url": "https://livepocket.jp/e/nyciq",
+   "addedAt": "2027-01-01T08:54:00+09:00"
   }
  ]
 }
