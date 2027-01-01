@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T08:54:00+09:00",
+ "updatedAt": "2027-01-02T08:54:00+09:00",
  "sources": "入荷Now・カード抽選.com・トレカ抽選情報・各ショップ公式",
  "lotteries": [
   {
@@ -238,18 +238,6 @@
    "addedAt": "2026-12-22T08:53:00+09:00"
   },
   {
-   "id": "pk-biccamera-hiroshima-1223",
-   "game": "pokemon",
-   "product": "30th CELEBRATION BOX",
-   "shop": "ビックカメラ 広島駅前店",
-   "method": "store",
-   "start": "2026-12-23T10:00:00+09:00",
-   "end": "2026-12-25T23:59:00+09:00",
-   "note": "店頭抽選・応募方法は店頭の案内",
-   "source": "https://nyuka-now.com/archives/2459",
-   "addedAt": "2026-12-23T08:53:00+09:00"
-  },
-  {
    "id": "db-cardbox-ogaki-sb02",
    "game": "dragonball",
    "product": "フュージョンワールド STORY BOOSTER 02",
@@ -288,19 +276,6 @@
    "addedAt": "2026-12-24T08:54:00+09:00"
   },
   {
-   "id": "pk-aeonstyle-stormemerald-1224",
-   "game": "pokemon",
-   "product": "拡張パック ストームエメラルダ 60パックセット",
-   "shop": "イオンスタイルオンライン",
-   "method": "online",
-   "start": "2026-12-24T11:00:00+09:00",
-   "end": "2026-12-25T23:59:00+09:00",
-   "note": "WEB抽選・会員限定・本人名義のイオンカード払い・1世帯1点",
-   "source": "https://nyuka-now.com/archives/2459",
-   "url": "https://aeonretail.com/Page/k-lottery_oneitem_02.aspx",
-   "addedAt": "2026-12-24T08:54:00+09:00"
-  },
-  {
    "id": "db-tsutaya-yame-sb02",
    "game": "dragonball",
    "product": "フュージョンワールド STORY BOOSTER 02",
@@ -336,18 +311,6 @@
    "note": "LivePocketで店舗ごとに応募・店頭で購入（1/4〜1/11）",
    "source": "https://nyuka-now.com/archives/97393",
    "url": "https://livepocket.jp/p/4jfm4",
-   "addedAt": "2026-12-25T08:53:00+09:00"
-  },
-  {
-   "id": "db-dorasuta-sb02-1225",
-   "game": "dragonball",
-   "product": "フュージョンワールド STORY BOOSTER 02",
-   "shop": "ドラゴンスター通販",
-   "method": "online",
-   "end": "2026-12-25T23:59:00+09:00",
-   "url": "https://dorasuta.membercard.jp/lottery-entry?ekey=SGdWUTB0dUNYSlpoZEJSMk14bEpKZz09",
-   "note": "会員限定のWeb抽選",
-   "source": "https://www.cardchusen.com/dragonball",
    "addedAt": "2026-12-25T08:53:00+09:00"
   },
   {
@@ -545,6 +508,45 @@
    "source": "https://nyuka-now.com/archives/97393",
    "url": "https://livepocket.jp/e/nyciq",
    "addedAt": "2027-01-01T08:54:00+09:00"
+  },
+  {
+   "id": "pk-hareruya2-hadou-0101",
+   "game": "pokemon",
+   "product": "ハドウシーカー（BOX購入権）",
+   "shop": "晴れる屋2通販",
+   "method": "online",
+   "start": "2027-01-01T15:00:00+09:00",
+   "end": "2027-01-06T15:00:00+09:00",
+   "note": "晴れる屋2のLINE会員＋LivePocketで応募・1人1点・当選発表1/12予定・店頭受取不可",
+   "source": "https://nyuka-now.com/archives/2459",
+   "url": "https://livepocket.jp/e/3p59a",
+   "addedAt": "2027-01-02T08:54:00+09:00"
+  },
+  {
+   "id": "pk-dmm-myca-30th-0101",
+   "game": "pokemon",
+   "product": "30th CELEBRATION BOX",
+   "shop": "DMMマイカ",
+   "method": "online",
+   "start": "2027-01-01T12:00:00+09:00",
+   "end": "2027-01-07T23:59:00+09:00",
+   "note": "DMMマイカ会員が対象（購入履歴は不要）・当選発表1/8以降順次",
+   "source": "https://nyuka-now.com/archives/2459",
+   "url": "https://myca.dmm.com/campaign/newyear-30th-celebration-2027",
+   "addedAt": "2027-01-02T08:54:00+09:00"
+  },
+  {
+   "id": "op-mrmax-op16op17eb05-0101",
+   "game": "onepiece",
+   "product": "OP-16 決戦の刻・OP-17 世界最強の戦士・EB-05 Heroines Edition vol.2",
+   "shop": "MrMax（アプリ）",
+   "method": "store",
+   "start": "2027-01-01T00:00:00+09:00",
+   "end": "2027-01-11T23:59:00+09:00",
+   "note": "MrMaxアプリ会員・期間中にアプリ会員証で3,000円（税別）以上の購入が条件・購入は受取店舗で1/19〜1/31・当選発表1/19",
+   "source": "https://nyuka-now.com/archives/97393",
+   "url": "https://mrmax.jp/special-campaign/843",
+   "addedAt": "2027-01-02T08:54:00+09:00"
   }
  ]
 }
